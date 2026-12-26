@@ -10,7 +10,13 @@
 ![PyTorch](https://img.shields.io/badge/PyTorch-CPU-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
 ![Sentence Transformers](https://img.shields.io/badge/Embedding-multilingual--e5--small-0D9488?style=for-the-badge)
 ![Flask](https://img.shields.io/badge/Flask-3.1-0F172A?style=for-the-badge&logo=flask&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-Cloud%20Ready-C81E1E?style=for-the-badge&logo=streamlit&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-Live-C81E1E?style=for-the-badge&logo=streamlit&logoColor=white)
+
+<br />
+
+[![🚀 Buka Live Demo GarudaSearch](https://img.shields.io/badge/%F0%9F%9A%80%20BUKA%20LIVE%20DEMO-garudasearch.streamlit.app-C81E1E?style=for-the-badge&logo=streamlit&logoColor=white)](https://garudasearch.streamlit.app/)
+
+**Link Aplikasi Online:** https://garudasearch.streamlit.app/
 
 **Kelompok Penyusun:**  
 **Agus Susanto** (`202310370311373`) · **Boby Yohansyah** (`202310370311374`)
@@ -18,7 +24,9 @@
 </div>
 
 <p align="center">
-  <img src="report_assets/prototype_home.png" alt="GarudaSearch Semantic — Halaman Utama & Interactive Retrieval Lab" width="100%" />
+  <a href="https://garudasearch.streamlit.app/" target="_blank">
+    <img src="report_assets/prototype_home.png" alt="GarudaSearch Semantic — Halaman Utama & Interactive Retrieval Lab" width="100%" />
+  </a>
 </p>
 
 ---
