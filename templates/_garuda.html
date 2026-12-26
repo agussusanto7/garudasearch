@@ -1,0 +1,102 @@
+{# ============================================================================
+   _garuda.html — Emblem Geometris Garuda Nusantara (Modern Sporty Vector)
+   Bukan kartun: perisai & sayap Garuda bersegmen merah-emas metalik dengan
+   kilau shimmer, animasi kepak elegan, dan parallax 3D mengikuti kursor.
+   ============================================================================ #}
+
+{% macro garuda_nav_emblem() %}
+<svg class="brand-emblem" viewBox="0 0 64 64" aria-hidden="true">
+  <defs>
+    <linearGradient id="gNavGold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fde047"/>
+      <stop offset="50%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#b45309"/>
+    </linearGradient>
+    <linearGradient id="gNavRed" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#dc2626"/>
+      <stop offset="100%" stop-color="#991b1b"/>
+    </linearGradient>
+  </defs>
+  <!-- Perisai Modern -->
+  <path d="M32 4 L56 14 V33 C56 47 45 56 32 60 C19 56 8 47 8 33 V14 Z"
+        fill="url(#gNavRed)" stroke="url(#gNavGold)" stroke-width="2.6" stroke-linejoin="round"/>
+  <!-- Sayap V Geometris -->
+  <path d="M14 23 L29 31 L24 38 L15 31 Z M50 23 L35 31 L40 38 L49 31 Z" fill="url(#gNavGold)"/>
+  <!-- Siluet Kepala Garuda Profil -->
+  <path d="M24 22 L34 17 L32 22 L41 21 L37 26 L44 32 L36 33 L33 44 L26 37 L28 31 L24 27 Z" fill="#ffffff"/>
+  <circle cx="33.5" cy="26.5" r="1.8" fill="#0f172a"/>
+</svg>
+{% endmacro %}
+
+{% macro garuda_hero_crest() %}
+<div class="crest-stage">
+  <button type="button" id="garuda-crest" class="crest-trigger" aria-label="Emblem GarudaSearch — klik untuk sorotan statistik IR">
+    <div class="crest-aura" aria-hidden="true"></div>
+    <svg class="garuda-crest-svg" viewBox="0 0 220 150" aria-hidden="true">
+      <defs>
+        <linearGradient id="gGold" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" stop-color="#fef08a"/>
+          <stop offset="45%" stop-color="#f59e0b"/>
+          <stop offset="100%" stop-color="#b45309"/>
+        </linearGradient>
+        <linearGradient id="gCrimson" x1="0%" y1="0%" x2="0%" y2="100%">
+          <stop offset="0%" stop-color="#dc2626"/>
+          <stop offset="100%" stop-color="#7f1d1d"/>
+        </linearGradient>
+        <linearGradient id="gObsidian" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" stop-color="#1e293b"/>
+          <stop offset="100%" stop-color="#0b1120"/>
+        </linearGradient>
+        <clipPath id="shieldClip">
+          <path d="M110 20 L146 35 V68 C146 95 130 113 110 123 C90 113 74 95 74 68 V35 Z"/>
+        </clipPath>
+      </defs>
+
+      <!-- Sayap Kiri Geometris (4 Bilah Bulu Tajam Merah-Emas) -->
+      <g class="crest-wing-l">
+        <path d="M76 48 L12 22 L28 45 L72 60 Z" fill="url(#gCrimson)" stroke="url(#gGold)" stroke-width="1.6" stroke-linejoin="round"/>
+        <path d="M74 64 L18 50 L34 69 L72 76 Z" fill="url(#gGold)"/>
+        <path d="M75 79 L32 76 L46 93 L77 91 Z" fill="url(#gCrimson)" stroke="url(#gGold)" stroke-width="1.4" stroke-linejoin="round"/>
+        <path d="M80 94 L49 98 L61 112 L84 104 Z" fill="url(#gGold)" opacity="0.9"/>
+      </g>
+
+      <!-- Sayap Kanan Geometris (Simetris) -->
+      <g class="crest-wing-r">
+        <path d="M144 48 L208 22 L192 45 L148 60 Z" fill="url(#gCrimson)" stroke="url(#gGold)" stroke-width="1.6" stroke-linejoin="round"/>
+        <path d="M146 64 L202 50 L186 69 L148 76 Z" fill="url(#gGold)"/>
+        <path d="M145 79 L188 76 L174 93 L143 91 Z" fill="url(#gCrimson)" stroke="url(#gGold)" stroke-width="1.4" stroke-linejoin="round"/>
+        <path d="M140 94 L171 98 L159 112 L136 104 Z" fill="url(#gGold)" opacity="0.9"/>
+      </g>
+
+      <!-- Ekor Bawah Perisai -->
+      <path d="M98 118 L110 140 L122 118 Z" fill="url(#gGold)"/>
+
+      <!-- Perisai Tengah & Siluet Kepala Garuda -->
+      <g class="crest-core">
+        <path d="M110 18 L149 34 V69 C149 97 132 116 110 127 C88 116 71 97 71 69 V34 Z"
+              fill="url(#gObsidian)" stroke="url(#gGold)" stroke-width="3" stroke-linejoin="round"/>
+        <path d="M110 25 L142 38 V68 C142 91 128 107 110 116 C92 107 78 91 78 68 V38 Z"
+              fill="url(#gCrimson)"/>
+        <!-- Garis Vektor Halus di Dalam Perisai -->
+        <path d="M84 88 L110 104 L136 88" fill="none" stroke="url(#gGold)" stroke-width="2" stroke-linecap="round" opacity="0.7"/>
+        <!-- Siluet Kepala Garuda Modern -->
+        <path d="M92 52 L112 36 L109 47 L124 41 L119 52 L133 58 L127 65 L118 64 L122 76 L110 92 L96 76 L100 66 L91 61 Z"
+              fill="#ffffff"/>
+        <!-- Paruh Emas Tajam -->
+        <path d="M118 54 L134 59 L126 67 L116 64 Z" fill="url(#gGold)"/>
+        <!-- Mata Tajam -->
+        <polygon points="111,53 117,51 116,56 111,56" fill="#0b1120"/>
+
+        <!-- Efek Shimmer Cahaya Emas Menyapu Perisai -->
+        <g clip-path="url(#shieldClip)">
+          <polygon class="crest-shimmer" points="90,10 112,10 92,130 70,130" fill="#ffffff" opacity="0.35"/>
+        </g>
+      </g>
+    </svg>
+  </button>
+
+  <div id="hero-ticker" class="status-ticker" role="status" aria-live="polite">
+    <span class="tag-accent">Siap</span> · 1.177 berita Timnas Indonesia terindeks dalam ruang 384 dimensi
+  </div>
+</div>
+{% endmacro %}

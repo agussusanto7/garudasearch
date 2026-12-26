@@ -1,0 +1,49 @@
+﻿query_id,tipe,query,method,n_relevan,P@5,R@5,MRR@5,MAP@5,P@10,R@10,MRR@10,MAP@10
+Q1,kata kunci,Emil Audero penalti final,bm25,10,1.0,0.5,1.0,1.0,0.8,0.8,1.0,0.7532142857142856
+Q1,kata kunci,Emil Audero penalti final,tfidf,10,0.6,0.3,1.0,0.6,0.7,0.7,1.0,0.5658333333333333
+Q1,kata kunci,Emil Audero penalti final,semantic,10,1.0,0.5,1.0,1.0,0.9,0.9,1.0,0.9
+Q1,kata kunci,Emil Audero penalti final,hybrid,10,1.0,0.5,1.0,1.0,0.8,0.8,1.0,0.8
+Q2,kata kunci,kartu merah Thom Haye,bm25,10,1.0,0.5,1.0,1.0,0.9,0.9,1.0,0.9
+Q2,kata kunci,kartu merah Thom Haye,tfidf,10,0.4,0.2,1.0,0.3,0.5,0.5,1.0,0.2873015873015873
+Q2,kata kunci,kartu merah Thom Haye,semantic,10,1.0,0.5,1.0,1.0,0.9,0.9,1.0,0.9
+Q2,kata kunci,kartu merah Thom Haye,hybrid,10,1.0,0.5,1.0,1.0,0.9,0.9,1.0,0.9
+Q3,kata kunci,Mitchell Baker top skor Piala AFF,bm25,5,0.6,0.6,1.0,0.6,0.3,0.6,1.0,0.6
+Q3,kata kunci,Mitchell Baker top skor Piala AFF,tfidf,5,0.6,0.6,1.0,0.55,0.4,0.8,1.0,0.6642857142857143
+Q3,kata kunci,Mitchell Baker top skor Piala AFF,semantic,5,0.4,0.4,0.5,0.2333333333333333,0.3,0.6,0.5,0.319047619047619
+Q3,kata kunci,Mitchell Baker top skor Piala AFF,hybrid,5,0.6,0.6,1.0,0.4833333333333333,0.3,0.6,1.0,0.4833333333333333
+Q4,kata kunci,FAM protes FIFA injury time,bm25,9,0.8,0.4444444444444444,1.0,0.8,0.7,0.7777777777777778,1.0,0.7294973544973544
+Q4,kata kunci,FAM protes FIFA injury time,tfidf,9,0.8,0.4444444444444444,1.0,0.8,0.7,0.7777777777777778,1.0,0.7186948853615519
+Q4,kata kunci,FAM protes FIFA injury time,semantic,9,1.0,0.5555555555555556,1.0,1.0,0.6,0.6666666666666666,1.0,0.6507936507936507
+Q4,kata kunci,FAM protes FIFA injury time,hybrid,9,1.0,0.5555555555555556,1.0,1.0,0.7,0.7777777777777778,1.0,0.7638888888888888
+Q5,kata kunci,Prabowo nonton final GBK,bm25,9,0.8,0.4444444444444444,1.0,0.76,0.8,0.8888888888888888,1.0,0.7961640211640211
+Q5,kata kunci,Prabowo nonton final GBK,tfidf,9,0.8,0.4444444444444444,0.5,0.5433333333333333,0.8,0.8888888888888888,0.5,0.6757936507936508
+Q5,kata kunci,Prabowo nonton final GBK,semantic,9,1.0,0.5555555555555556,1.0,1.0,0.6,0.6666666666666666,1.0,0.6507936507936507
+Q5,kata kunci,Prabowo nonton final GBK,hybrid,9,1.0,0.5555555555555556,1.0,1.0,0.6,0.6666666666666666,1.0,0.6666666666666666
+Q6,kata kunci,Elkan Baggott gol final Thailand,bm25,8,1.0,0.625,1.0,1.0,0.7,0.875,1.0,0.875
+Q6,kata kunci,Elkan Baggott gol final Thailand,tfidf,8,0.8,0.5,1.0,0.6433333333333333,0.5,0.625,1.0,0.47152777777777777
+Q6,kata kunci,Elkan Baggott gol final Thailand,semantic,8,1.0,0.625,1.0,1.0,0.7,0.875,1.0,0.875
+Q6,kata kunci,Elkan Baggott gol final Thailand,hybrid,8,1.0,0.625,1.0,1.0,0.8,1.0,1.0,0.975
+Q7,parafrase,pemain timnas yang masih berstatus mahasiswa,bm25,4,0.6,0.75,1.0,0.75,0.3,0.75,1.0,0.75
+Q7,parafrase,pemain timnas yang masih berstatus mahasiswa,tfidf,4,0.6,0.75,1.0,0.75,0.3,0.75,1.0,0.75
+Q7,parafrase,pemain timnas yang masih berstatus mahasiswa,semantic,4,0.8,1.0,1.0,1.0,0.4,1.0,1.0,1.0
+Q7,parafrase,pemain timnas yang masih berstatus mahasiswa,hybrid,4,0.6,0.75,1.0,0.75,0.4,1.0,1.0,0.9166666666666666
+Q8,parafrase,Indonesia dipermalukan Vietnam tanpa balas di kandang sendiri,bm25,18,0.6,0.16666666666666666,0.3333333333333333,0.2866666666666666,0.6,0.3333333333333333,0.3333333333333333,0.3229761904761905
+Q8,parafrase,Indonesia dipermalukan Vietnam tanpa balas di kandang sendiri,tfidf,18,0.4,0.1111111111111111,1.0,0.3333333333333333,0.6,0.3333333333333333,1.0,0.38222222222222224
+Q8,parafrase,Indonesia dipermalukan Vietnam tanpa balas di kandang sendiri,semantic,18,0.8,0.2222222222222222,1.0,0.6433333333333333,0.8,0.4444444444444444,1.0,0.6258730158730159
+Q8,parafrase,Indonesia dipermalukan Vietnam tanpa balas di kandang sendiri,hybrid,18,1.0,0.2777777777777778,1.0,1.0,1.0,0.5555555555555556,1.0,1.0
+Q9,parafrase,cara menonton siaran pertandingan secara daring,bm25,21,1.0,0.23809523809523808,1.0,1.0,1.0,0.47619047619047616,1.0,1.0
+Q9,parafrase,cara menonton siaran pertandingan secara daring,tfidf,21,1.0,0.23809523809523808,1.0,1.0,0.9,0.42857142857142855,1.0,0.9
+Q9,parafrase,cara menonton siaran pertandingan secara daring,semantic,21,1.0,0.23809523809523808,1.0,1.0,0.8,0.38095238095238093,1.0,0.8
+Q9,parafrase,cara menonton siaran pertandingan secara daring,hybrid,21,1.0,0.23809523809523808,1.0,1.0,1.0,0.47619047619047616,1.0,1.0
+Q10,parafrase,pemain yang kecapekan karena jadwal padat antara klub dan tim nasional,bm25,3,0.4,0.6666666666666666,1.0,0.5555555555555555,0.3,1.0,1.0,0.6666666666666666
+Q10,parafrase,pemain yang kecapekan karena jadwal padat antara klub dan tim nasional,tfidf,3,0.2,0.3333333333333333,0.5,0.16666666666666666,0.1,0.3333333333333333,0.5,0.16666666666666666
+Q10,parafrase,pemain yang kecapekan karena jadwal padat antara klub dan tim nasional,semantic,3,0.4,0.6666666666666666,1.0,0.5,0.3,1.0,1.0,0.6
+Q10,parafrase,pemain yang kecapekan karena jadwal padat antara klub dan tim nasional,hybrid,3,0.6,1.0,1.0,1.0,0.3,1.0,1.0,1.0
+Q11,parafrase,reaksi pelatih lawan setelah timnya kalah di partai puncak,bm25,2,0.2,0.5,0.5,0.25,0.1,0.5,0.5,0.25
+Q11,parafrase,reaksi pelatih lawan setelah timnya kalah di partai puncak,tfidf,2,0.2,0.5,0.25,0.125,0.1,0.5,0.25,0.125
+Q11,parafrase,reaksi pelatih lawan setelah timnya kalah di partai puncak,semantic,2,0.4,1.0,0.5,0.45,0.2,1.0,0.5,0.45
+Q11,parafrase,reaksi pelatih lawan setelah timnya kalah di partai puncak,hybrid,2,0.2,0.5,1.0,0.5,0.1,0.5,1.0,0.5
+Q12,parafrase,turnamen baru yang dibuat FIFA untuk negara Asia Tenggara,bm25,7,0.6,0.42857142857142855,1.0,0.55,0.4,0.5714285714285714,1.0,0.45
+Q12,parafrase,turnamen baru yang dibuat FIFA untuk negara Asia Tenggara,tfidf,7,0.2,0.14285714285714285,0.2,0.04,0.1,0.14285714285714285,0.2,0.028571428571428574
+Q12,parafrase,turnamen baru yang dibuat FIFA untuk negara Asia Tenggara,semantic,7,0.8,0.5714285714285714,1.0,0.8,0.6,0.8571428571428571,1.0,0.7687074829931974
+Q12,parafrase,turnamen baru yang dibuat FIFA untuk negara Asia Tenggara,hybrid,7,0.6,0.42857142857142855,1.0,0.6,0.6,0.8571428571428571,1.0,0.7210884353741497

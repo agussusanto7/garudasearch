@@ -1,0 +1,12 @@
+{
+    // Interpreter project ini = .venv di folder project (Python 3.11.9).
+    // Dipakai untuk tombol Run, notebook (.ipynb), dan aktivasi otomatis di terminal.
+    "python.defaultInterpreterPath": "${workspaceFolder}\\.venv\\Scripts\\python.exe",
+    "python.terminal.activateEnvironment": true,
+
+    // Cadangan: setiap terminal baru (Git Bash / PowerShell / cmd) di project ini
+    // mendahulukan .venv\Scripts di PATH, jadi `python app.py` pasti memakai .venv.
+    "terminal.integrated.env.windows": {
+        "PATH": "${workspaceFolder}\\.venv\\Scripts;${env:PATH}"
+    }
+}

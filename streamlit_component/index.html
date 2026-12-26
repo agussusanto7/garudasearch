@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GarudaSearch Semantic</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <style id="garuda-base-reset">
+    html, body.is-embedded-frame {
+      height: 100% !important;
+      width: 100% !important;
+      margin: 0 !important;
+      padding: 0 !important;
+      overflow: hidden !important;
+      background: #f8fafc;
+    }
+    #garuda-mount {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      overflow-y: auto;
+      overflow-x: hidden;
+      -webkit-overflow-scrolling: touch;
+      outline: none;
+    }
+  </style>
+</head>
+<body class="is-embedded-frame">
+  <div id="garuda-mount" tabindex="-1"></div>
+
+  <script>
+  (function () {
+    "use strict";
+
+    let booted = false;
+    let seq = 0;
+    const pending = new Map();
+
+    function sendToStreamlit(type, payload) {
+      window.parent.postMessage(Object.assign({ isStreamlitMessage: true, type }, payload || {}), "*");
+    }
+
+    // Jembatan fetch() yang dipanggil oleh static/app.js
+    window.__GARUDA_BRIDGE__ = {
+      fetch(url, expectJson) {
+        return new Promise((resolve, reject) => {
+          const req_id = ++seq;
+          const timer = setTimeout(() => {
+            if (pending.has(req_id)) {
+              pending.delete(req_id);
+              reject(new Error("RPC timeout"));
+            }
+          }, 45000);
+          pending.set(req_id, { resolve, reject, timer, expectJson: !!expectJson });
+          sendToStreamlit("streamlit:setComponentValue", {
+            value: { req_id, url, expect_json: !!expectJson }
+          });
+        });
+      }
+    };
+
+    function runScript(code, id) {
+      const old = document.getElementById(id);
+      if (old) old.remove();
+      const s = document.createElement("script");
+      s.id = id;
+      s.textContent = code;
+      document.body.appendChild(s);
+    }
+
+    function boot(args) {
+      booted = true;
+      const style = document.createElement("style");
+      style.id = "garuda-style";
+      style.textContent = args.css_text || "";
+      document.head.appendChild(style);
+
+      const mount = document.getElementById("garuda-mount");
+      mount.innerHTML = args.boot_html || "";
+
+      // Jalankan korpus.js lalu app.js sekali saja
+      if (args.korpus_js) runScript(args.korpus_js, "garuda-korpus-js");
+      if (args.app_js) runScript(args.app_js, "garuda-app-js");
+
+      // Beritahu tinggi awal (fallback bila CSS iframe tidak 100vh)
+      sendToStreamlit("streamlit:setFrameHeight", { height: Math.max(window.innerHeight || 900, 900) });
+    }
+
+    window.addEventListener("message", function (event) {
+      const msg = event.data;
+      if (!msg || msg.type !== "streamlit:render") return;
+      const args = msg.args || {};
+
+      if (!booted && args.boot_html) {
+        boot(args);
+      }
+
+      const rpc = args.rpc;
+      if (rpc && rpc.req_id && pending.has(rpc.req_id)) {
+        const entry = pending.get(rpc.req_id);
+        pending.delete(rpc.req_id);
+        clearTimeout(entry.timer);
+        if (rpc.status >= 400) {
+          entry.reject(new Error("HTTP " + rpc.status));
+        } else if (entry.expectJson) {
+          try {
+            entry.resolve(JSON.parse(rpc.body));
+          } catch (err) {
+            entry.reject(err);
+          }
+        } else {
+          entry.resolve(rpc.body);
+        }
+      }
+    });
+
+    // Umumkan iframe siap menerima props pertama dari Streamlit
+    sendToStreamlit("streamlit:componentReady", { apiVersion: 1 });
+  })();
+  </script>
+</body>
+</html>

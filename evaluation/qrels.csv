@@ -1,0 +1,302 @@
+﻿query_id,query,doc_id,title,found_by,relevan,alasan
+Q1,Emil Audero penalti final,D125,"Tampil Cool di Final FIFA ASEAN Cup 2026, Emil Audero Dinilai Layak Jadi Kiper Utama Timnas Indonesia di Piala Asia 2027",bm25#2; hybrid#3; semantic#5,1,aksi Audero memblok penalti ke-4 Thailand & dinilai layak kiper utama
+Q1,Emil Audero penalti final,D149,Fakta Menarik Laga Final Indonesia Vs Thailand di FIFA ASEAN Cup 2026: Presiden RI Hadir Sekaligus Emil Audero Jadi Pahlawan,tfidf#7,1,salah satu fakta utama: Emil Audero jadi pahlawan final
+Q1,Emil Audero penalti final,D199,"Emil Audero Gagalkan Penalti Thailand, Rayo Vallecano Beri Ucapan Selamat Timnas Indonesia Juara",bm25#1; hybrid#1; semantic#3,1,Audero gagalkan penalti Thailand di final
+Q1,Emil Audero penalti final,D201,Emil Audero Ungkap Perasaannya setelah Timnas Indonesia Juara FIFA ASEAN Cup 2026: Kami Membuat Sejarah,bm25#8; hybrid#7; semantic#8,1,tanggapan Audero setelah membawa juara
+Q1,Emil Audero penalti final,D207,"Ekspresi Skuad Indonesia usai Juara FIFA ASEAN Cup 2026: Tangisan Rizky Ridho Pecah, John Herdman Gendong Sumardji",bm25#6; hybrid#10,0,fokus ekspresi skuad; Audero hanya disebut
+Q1,Emil Audero penalti final,D225,Emil Audero Ungkap Rahasia Timnas Indonesia Juara FIFA ASEAN Cup 2026: Pantang Menyerah hingga Menit Akhir!,bm25#10; hybrid#8; semantic#9,1,Audero ungkap rahasia juara (fokus pada Audero)
+Q1,Emil Audero penalti final,D227,"Timnas Indonesia Juara FIFA ASEAN Cup 2026, Akhiri Penantian Gelar Selama 35 Tahun",tfidf#2,0,laporan umum final
+Q1,Emil Audero penalti final,D3,Audero Dapat Guard of Honour dari Rayo usai Juara FIFA ASEAN Cup,bm25#7; hybrid#6; semantic#7,1,guard of honour untuk Audero atas gelar juara
+Q1,Emil Audero penalti final,D326,Media Spanyol Prediksi Emil Audero Kembali Jadi Pilihan Pertama Timnas Indonesia di Final FIFA ASEAN Cup 2026,tfidf#4,0,"prediksi sebelum final, bukan aksi adu penalti"
+Q1,Emil Audero penalti final,D42,"Juara FIFA ASEAN Cup, Emil Audero: Ini Akan Dikenang Selamanya",semantic#6,1,pernyataan Audero setelah juara
+Q1,Emil Audero penalti final,D56,Pemain Thailand Minta Maaf Gagal Cetak Gol Penalti,bm25#9; hybrid#9; semantic#10,0,fokus pemain Thailand yang gagal penalti
+Q1,Emil Audero penalti final,D620,"Maarten Paes Amankan Poin, Emil Audero Tuntaskan dengan Trofi",bm25#3; hybrid#2; semantic#1,1,andil Audero menuntaskan final (adu penalti)
+Q1,Emil Audero penalti final,D624,Justin Hubner: Beginilah Kalau El Preman Marah,tfidf#4,0,fokus Justin Hubner
+Q1,Emil Audero penalti final,D625,FIFA ASEAN Cup 2026: John Herdman Kabarkan Kiper Timnas Indonesia Emil Audero Alami Cedera,tfidf#5,0,cedera Audero di fase grup
+Q1,Emil Audero penalti final,D634,"Usai Timnas Indonesia Juara, Calvin Verdonk Dinanti Arsenal",tfidf#5,0,fokus Calvin Verdonk
+Q1,Emil Audero penalti final,D64,"Rayo Vallecano: Selamat, Audero!",bm25#4; hybrid#5; semantic#4,1,ucapan selamat Rayo untuk Audero pahlawan tos-tosan
+Q1,Emil Audero penalti final,D651,"Indonesia Juara FIFA ASEAN Cup, Jay Idzes Langsung 'Lapar'",tfidf#1,0,fokus Jay Idzes
+Q1,Emil Audero penalti final,D664,Rayo Vallecano Ucapkan Selamat ke Emil Audero usai Indonesia Juara,bm25#5; hybrid#4; semantic#2,1,Rayo ucapkan selamat; Audero pahlawan adu penalti
+Q1,Emil Audero penalti final,D682,Peringkat FIFA Timnas Indonesia Usai Raih Trofi ASEAN Cup 2026,tfidf#3,0,fokus peringkat FIFA
+Q1,Emil Audero penalti final,D706,"Extra Time Indonesia Vs Thailand Tuntas 2-2, Lanjut Adu Penalti",tfidf#10,0,laporan perpanjangan waktu
+Q1,Emil Audero penalti final,D708,"Indonesia Raih Juara FIFA ASEAN Cup 2026, Adu Penalti Dramatis!",tfidf#9,0,laporan umum final
+Q1,Emil Audero penalti final,D710,"Indonesia vs Thailand 2-2 Usai 120 Menit Duel, Lanjut Adu Penalti",tfidf#8,0,laporan umum final
+Q1,Emil Audero penalti final,D721,Babak Pertama Indonesia Vs Thailand: Garuda Diimbangi Gajah Perang 0-0,tfidf#6,0,laporan babak pertama
+Q1,Emil Audero penalti final,D815,Indonesia Vs Thailand: Emil Audero Mau Garuda Main Enjoy,tfidf#7,0,pernyataan Audero sebelum final
+Q2,kartu merah Thom Haye,D1089,Klasemen Terbaru Grup A FIFA ASEAN Cup 2026: Indonesia Posisi 2,tfidf#3,0,fokus artikel berbeda / hanya menyebut sekilas
+Q2,kartu merah Thom Haye,D1173,Kevin Diks Belain Thom Haye,bm25#1; hybrid#4; semantic#6,1,Kevin Diks membela Thom Haye soal kartu merah
+Q2,kartu merah Thom Haye,D1180,Kapan Indonesia Vs Bangladesh di FIFA ASEAN Cup 2026? Ini Jadwalnya,tfidf#2,0,fokus artikel berbeda / hanya menyebut sekilas
+Q2,kartu merah Thom Haye,D185,Eks Pelatih Timnas Indonesia Sebut Kartu Merah Thom Haye Berdampak Besar,bm25#9; hybrid#8; semantic#7; tfidf#2,1,dampak kartu merah Thom Haye menurut Rahmad Darmawan
+Q2,kartu merah Thom Haye,D202,Klasemen FIFA ASEAN Cup 2026 Usai Indonesia Ditahan Malaysia,tfidf#5,0,fokus klasemen
+Q2,kartu merah Thom Haye,D232,"Haye Kartu Merah, Indonesia Vs Malaysia 0-0 di Babak Pertama",bm25#7; hybrid#7; semantic#8,1,laporan babak pertama dengan kartu merah Haye sebagai sorotan judul
+Q2,kartu merah Thom Haye,D365,"Catatan Menarik setelah Timnas Indonesia Melibas Bangladesh di FIFA ASEAN Cup 2026: Mitchell Baker Cetak 5 Gol, Garuda ke Final",tfidf#8,0,fokus laga vs Bangladesh
+Q2,kartu merah Thom Haye,D430,Malaysia Wajib Menang atas Singapura demi Dapatkan Tiket Final FIFA ASEAN Cup 2026,tfidf#5,0,fokus artikel berbeda / hanya menyebut sekilas
+Q2,kartu merah Thom Haye,D469,"Pengamat Ini Bilang Kartu Merah Thom Haye Keputusan Tepat, Arif Aiman Memang Sulit Dihentikan",bm25#4; hybrid#2; semantic#2,1,pengamat menilai kartu merah Haye tepat
+Q2,kartu merah Thom Haye,D473,"PR Besar John Herdman Atasi Kebuntuan Timnas Indonesia Tanpa Thom Haye, Pengamat: Butuh Alternatif Pemain Kreatif",bm25#6; hybrid#6; semantic#5,1,dampak absennya Haye akibat kartu merah
+Q2,kartu merah Thom Haye,D481,Analisis Rahmad Darmawan saat Timnas Indonesia Gagal Kalahkan Malaysia di FIFA ASEAN Cup 2026,bm25#10; hybrid#10,0,analisis laga secara umum; kartu merah hanya disebut
+Q2,kartu merah Thom Haye,D510,"Mudahnya Thom Haye Kena Kartu Merah Vs Malaysia, Pengamat Berasumsi karena Pengaruh Kualitas Liga Domestik",bm25#2; hybrid#1; semantic#1; tfidf#1,1,sorotan utama kartu merah Haye
+Q2,kartu merah Thom Haye,D516,"Timnas Indonesia Main Imbang dengan Malaysia di FIFA ASEAN Cup, Pengamat: Jangan Salahkan Pemain, John Herdman yang Harus Introspeksi",tfidf#6,0,fokus kritik ke Herdman; kartu merah disebut sekilas
+Q2,kartu merah Thom Haye,D528,"Eks Kapten Timnas Indonesia Soroti Hasil Imbang Skuad Garuda Vs Malaysia di FIFA ASEAN Cup: Kalah Jumlah Pemain, Strategi Jadi Enggak Jalan",tfidf#10,1,dampak bermain 10 orang akibat kartu merah Haye
+Q2,kartu merah Thom Haye,D546,"Hasil FIFA ASEAN Cup 2026: Diwarnai Kartu Merah Thom Haye, Timnas Indonesia 0-0 Vs Malaysia di GBK",bm25#8; hybrid#9; semantic#9,1,hasil laga diwarnai kartu merah Haye (judul)
+Q2,kartu merah Thom Haye,D550,"Kata John Herdman soal Kartu Merah Thom Haye dalam Laga Melawan Malaysia: Bisa Jadi Berkah, Bisa Jadi Kutukan",bm25#3; hybrid#3; semantic#3; tfidf#3,1,tanggapan Herdman soal kartu merah Haye
+Q2,kartu merah Thom Haye,D558,"Thom Haye Kena Kartu Merah, Timnas Indonesia Vs Malaysia Masih Tanpa Gol di 45 Menit Pertama FIFA ASEAN Cup 2026",bm25#5; hybrid#5; semantic#4,1,kejadian kartu merah Haye
+Q2,kartu merah Thom Haye,D565,Kata-Kata Kevin Diks usai Timnas Indonesia Diimbangi Malaysia di FIFA ASEAN Cup 2026: Bangga dengan Perjuangan Tim!,tfidf#8,0,fokus artikel berbeda / hanya menyebut sekilas
+Q2,kartu merah Thom Haye,D572,Hitung-hitungan Peluang Timnas Indonesia ke Final FIFA ASEAN Cup 2026 seusai Ditahan Imbang Malaysia,tfidf#6,0,fokus artikel berbeda / hanya menyebut sekilas
+Q2,kartu merah Thom Haye,D620,"Maarten Paes Amankan Poin, Emil Audero Tuntaskan dengan Trofi",tfidf#7,0,fokus artikel berbeda / hanya menyebut sekilas
+Q2,kartu merah Thom Haye,D779,Harapan Igor Tolic untuk Ragnar dan Thom Haye di Timnas Indonesia,semantic#10,0,fokus harapan pelatih Persib; kartu merah disebut sekilas
+Q2,kartu merah Thom Haye,D82,"Indonesia Vs Thailand: Garuda Sempat Unggul, Gajah Perang Balas Jadi 1-1",tfidf#4,0,fokus artikel berbeda / hanya menyebut sekilas
+Q2,kartu merah Thom Haye,D961,"Piala AFF 2026: Pengamat Apresiasi Kemenangan Timnas Indonesia atas Timor Leste, tapi Soroti Lambatnya Garuda Memecah Kebuntuan",tfidf#10,0,fokus artikel berbeda / hanya menyebut sekilas
+Q2,kartu merah Thom Haye,D992,"Indonesia Vs Thailand, Final FIFA ASEAN Cup 2026",tfidf#9,0,fokus artikel berbeda / hanya menyebut sekilas
+Q3,Mitchell Baker top skor Piala AFF,D1011,"Piala AFF 2026: Timnas Vietnam Punya Pemain untuk Meredam Mitchell Baker, tapi...",hybrid#8,0,"bukan soal top skor Piala AFF (top skor FIFA ASEAN Cup = turnamen berbeda, atau hanya debut/hattrick)"
+Q3,Mitchell Baker top skor Piala AFF,D1013,"Hattrick ke Gawang Kamboja di Piala AFF 2026, Mitchell Baker Diminta Lebih Gacor saat Timnas Indonesia Ketemu Vietnam",semantic#9,0,"bukan soal top skor Piala AFF (top skor FIFA ASEAN Cup = turnamen berbeda, atau hanya debut/hattrick)"
+Q3,Mitchell Baker top skor Piala AFF,D1034,Pengamat: Mitchell Baker Bikin Skema Serangan Timnas Indonesia Makin Variatif,semantic#10,0,"bukan soal top skor Piala AFF (top skor FIFA ASEAN Cup = turnamen berbeda, atau hanya debut/hattrick)"
+Q3,Mitchell Baker top skor Piala AFF,D1038,"Persaingan Top Scorer Piala AFF 2026 Diramaikan Dua Striker Naturalisasi, Mitchell Baker Dapat Penantang Baru!",bm25#2; hybrid#4; semantic#7,1,"persaingan top scorer Piala AFF 2026, Baker dapat penantang"
+Q3,Mitchell Baker top skor Piala AFF,D1055,Kata-Kata Mitchell Baker usai Debut Impresif Bersama Timnas Indonesia di Piala AFF 2026: Mimpi Jadi Kenyataan!,semantic#5,0,"bukan soal top skor Piala AFF (top skor FIFA ASEAN Cup = turnamen berbeda, atau hanya debut/hattrick)"
+Q3,Mitchell Baker top skor Piala AFF,D1075,Maarten Paes Angkat Topi untuk Mitchell Baker usai Hattrick ke Gawang Kamboja di Piala AFF 2026: Kerja Bagus Anak Muda!,hybrid#6; semantic#4,0,"bukan soal top skor Piala AFF (top skor FIFA ASEAN Cup = turnamen berbeda, atau hanya debut/hattrick)"
+Q3,Mitchell Baker top skor Piala AFF,D1083,Statistik Impresif Mitchell Baker saat Ukir Hattrick di Laga Debutnya Bersama Timnas Indonesia: Kamboja Dibuat Tak Berdaya!,hybrid#9,0,"bukan soal top skor Piala AFF (top skor FIFA ASEAN Cup = turnamen berbeda, atau hanya debut/hattrick)"
+Q3,Mitchell Baker top skor Piala AFF,D1145,"Mitchell Baker: Timnas Indonesia Sudah 6 Kali ke Final Piala AFF, Sekarang Waktunya Juara",semantic#8,0,"bukan soal top skor Piala AFF (top skor FIFA ASEAN Cup = turnamen berbeda, atau hanya debut/hattrick)"
+Q3,Mitchell Baker top skor Piala AFF,D118,Top Skor FIFA ASEAN Cup 2026: Mitchell Baker Salip Gol Striker Malaysia,bm25#7,0,"bukan soal top skor Piala AFF (top skor FIFA ASEAN Cup = turnamen berbeda, atau hanya debut/hattrick)"
+Q3,Mitchell Baker top skor Piala AFF,D186,4 Catatan Istimewa setelah Timnas Indonesia Juara FIFA ASEAN Cup 2026,tfidf#9,0,catatan juara FIFA ASEAN Cup (turnamen berbeda)
+Q3,Mitchell Baker top skor Piala AFF,D539,Jadwal Tayang dan Prediksi Susunan Pemain Timnas Indonesia Vs Vietnam,tfidf#3,0,"bukan soal top skor Piala AFF (top skor FIFA ASEAN Cup = turnamen berbeda, atau hanya debut/hattrick)"
+Q3,Mitchell Baker top skor Piala AFF,D646,"Di GBK Semua Bahagia, Kecuali...",tfidf#2,0,"bukan soal top skor Piala AFF (top skor FIFA ASEAN Cup = turnamen berbeda, atau hanya debut/hattrick)"
+Q3,Mitchell Baker top skor Piala AFF,D685,"Pesta Juara Makin Lengkap, Mitchell Baker Top Skor FIFA ASEAN Cup 2026",bm25#5; hybrid#2; semantic#1,0,"bukan soal top skor Piala AFF (top skor FIFA ASEAN Cup = turnamen berbeda, atau hanya debut/hattrick)"
+Q3,Mitchell Baker top skor Piala AFF,D691,"Makin Manis Pesta Juara Indonesia, Mitchell Baker Top Skor FIFA ASEAN Cup 2026",bm25#6; hybrid#10,0,"bukan soal top skor Piala AFF (top skor FIFA ASEAN Cup = turnamen berbeda, atau hanya debut/hattrick)"
+Q3,Mitchell Baker top skor Piala AFF,D76,Mitchell Baker Top Skor FIFA ASEAN Cup 2026,bm25#4; hybrid#7; tfidf#10,0,"bukan soal top skor Piala AFF (top skor FIFA ASEAN Cup = turnamen berbeda, atau hanya debut/hattrick)"
+Q3,Mitchell Baker top skor Piala AFF,D762,"Koleksi Gol Mitchell Baker Akhirnya Disusul Eks Striker Borneo FC, Perburuan Gelar Top Scorer Piala AFF 2026 Makin Ketat!",bm25#3; hybrid#3; semantic#3; tfidf#6,1,"perburuan top scorer Piala AFF 2026, koleksi gol Baker disusul"
+Q3,Mitchell Baker top skor Piala AFF,D770,"4 Catatan Menuju Semifinal Piala AFF 2026: 3 Kontestan Dipastikan Angkat Koper, Thailand dan Vietnam Perkasa",tfidf#7,1,salah satu catatan utama: Baker di puncak top scorer Piala AFF 2026
+Q3,Mitchell Baker top skor Piala AFF,D856,Indonesia Vs Thailand Final FIFA ASEAN Cup 2026 Malam Ini: Cek Jadwal dan Info Lengkap,tfidf#4,0,"bukan soal top skor Piala AFF (top skor FIFA ASEAN Cup = turnamen berbeda, atau hanya debut/hattrick)"
+Q3,Mitchell Baker top skor Piala AFF,D879,Mitchell Baker Top Skor Sementara FIFA ASEAN Cup 2026 dengan 5 Gol,hybrid#5; semantic#6,0,"bukan soal top skor Piala AFF (top skor FIFA ASEAN Cup = turnamen berbeda, atau hanya debut/hattrick)"
+Q3,Mitchell Baker top skor Piala AFF,D892,Mitchell Baker Pimpin Daftar Top Skor FIFA ASEAN Cup 2026,bm25#9,0,"bukan soal top skor Piala AFF (top skor FIFA ASEAN Cup = turnamen berbeda, atau hanya debut/hattrick)"
+Q3,Mitchell Baker top skor Piala AFF,D900,"Head to Head Indonesia Vs Thailand Jelang Final FIFA ASEAN Cup 2026, Siapa Lebih Unggul?",tfidf#7,0,"bukan soal top skor Piala AFF (top skor FIFA ASEAN Cup = turnamen berbeda, atau hanya debut/hattrick)"
+Q3,Mitchell Baker top skor Piala AFF,D919,Prediksi Final FIFA ASEAN Cup 2026: Susunan Pemain Indonesia,bm25#10,0,"bukan soal top skor Piala AFF (top skor FIFA ASEAN Cup = turnamen berbeda, atau hanya debut/hattrick)"
+Q3,Mitchell Baker top skor Piala AFF,D921,"Mitchell Baker Pimpin Top Scorer Piala AFF 2026, Buka Peluang Ikuti Jejak Bambang Pamungkas",bm25#1; hybrid#1; semantic#2; tfidf#1,1,Baker pimpin top scorer Piala AFF 2026
+Q3,Mitchell Baker top skor Piala AFF,D935,"3 Catatan Menarik Timnas Indonesia Vs Timor Leste: Baker Top Scorer, Garuda Kian Dekat ke Semifinal Piala AFF 2026",tfidf#2,1,catatan utama: Baker top scorer Piala AFF 2026 (judul)
+Q3,Mitchell Baker top skor Piala AFF,D962,Performa Bintang 5 Mitch Baker Bawa Timnas ke Final FIFA ASEAN Cup!,tfidf#5,0,"bukan soal top skor Piala AFF (top skor FIFA ASEAN Cup = turnamen berbeda, atau hanya debut/hattrick)"
+Q3,Mitchell Baker top skor Piala AFF,D971,Daftar Top Skor FIFA ASEAN Cup 2026: Mitchell Baker Bikin Quintrick,bm25#8; tfidf#9,0,"bukan soal top skor Piala AFF (top skor FIFA ASEAN Cup = turnamen berbeda, atau hanya debut/hattrick)"
+Q3,Mitchell Baker top skor Piala AFF,D982,Indonesia Vs Bangladesh: Mitchell Baker Menjawab Keraguan,tfidf#8,0,"bukan soal top skor Piala AFF (top skor FIFA ASEAN Cup = turnamen berbeda, atau hanya debut/hattrick)"
+Q4,FAM protes FIFA injury time,D115,Justin Hubner Balas Polemik Tambahan 7 Menit Injury Time,bm25#3; hybrid#3; semantic#5; tfidf#3,1,polemik tambahan 7 menit injury time (balasan Hubner)
+Q4,FAM protes FIFA injury time,D134,"FAM Surati FIFA, Pertanyakan Tambahan Waktu Laga Indonesia Vs Bangladesh",bm25#7; hybrid#5; semantic#4; tfidf#7,1,FAM surati FIFA soal tambahan waktu
+Q4,FAM protes FIFA injury time,D136,Asisten Pelatih Bangladesh Asal Vietnam Pertanyakan Tambahan Waktu 7 Menit,bm25#4; hybrid#6; semantic#7,1,asisten pelatih Bangladesh pertanyakan tambahan waktu
+Q4,FAM protes FIFA injury time,D148,FAM Malaysia Desak FIFA Klarifikasi Tambahan Waktu Indonesia Vs Bangladesh,bm25#6; hybrid#4; semantic#3; tfidf#6,1,FAM desak FIFA klarifikasi tambahan waktu
+Q4,FAM protes FIFA injury time,D241,"Laga FIFA ASEAN Cup Kembali Digelar di GBK, Polda Metro Siapkan Pengamanan",semantic#10,0,fokus artikel berbeda / hanya menyebut sekilas
+Q4,FAM protes FIFA injury time,D26,Bagaimana Nasib FIFA ASEAN Cup kalau Gianni Infantino Lengser?,hybrid#10,0,fokus artikel berbeda / hanya menyebut sekilas
+Q4,FAM protes FIFA injury time,D3,Audero Dapat Guard of Honour dari Rayo usai Juara FIFA ASEAN Cup,tfidf#9,0,fokus artikel berbeda / hanya menyebut sekilas
+Q4,FAM protes FIFA injury time,D327,"2 Naturalisasi Baru Malaysia Direstui FIFA, Dibawa ke FIFA ASEAN Cup?",bm25#5; hybrid#7; tfidf#5,0,FAM & FIFA tetapi soal naturalisasi pemain
+Q4,FAM protes FIFA injury time,D339,FIFA ASEAN Cup: Pelatih Timnas Indonesia John Herdman Pantau Pemain Cedera!,semantic#8,0,fokus artikel berbeda / hanya menyebut sekilas
+Q4,FAM protes FIFA injury time,D35,"Indonesia Juara FIFA ASEAN Cup 2026, Obat bagi Inner Child yang Terluka",hybrid#9,0,fokus artikel berbeda / hanya menyebut sekilas
+Q4,FAM protes FIFA injury time,D350,Justin Hubner Sebut Laga Timnas Indonesia 9-2 Bangladesh Paling Gila Dalam Kariernya,bm25#9,0,fokus komentar Hubner soal laga 9-2
+Q4,FAM protes FIFA injury time,D371,FAM Protes ke FIFA soal Perubahan Injury Time Indonesia vs Bangladesh,bm25#1; hybrid#1; semantic#2; tfidf#1,1,FAM protes resmi ke FIFA soal injury time
+Q4,FAM protes FIFA injury time,D381,"FAM Lapor ke FIFA, Minta Penjelasan Perubahan Injury Time Laga Timnas Indonesia Vs Bangladesh",bm25#2; hybrid#2; semantic#1; tfidf#2,1,FAM lapor ke FIFA soal perubahan injury time
+Q4,FAM protes FIFA injury time,D390,Cerita John Herdman tentang Perubahan Waktu di Injury Time dan 3 Gol dalam 37 Detik Timnas Indonesia di FIFA ASEAN Cup 2026,bm25#8; hybrid#8,1,Herdman bercerita soal perubahan waktu injury time
+Q4,FAM protes FIFA injury time,D406,"Drama 17 Gol di Jakarta dan Bandung! Malaysia Sudah Selebrasi di SJH, Timnas Indonesia yang Lolos ke Final FIFA ASEAN Cup 2026",bm25#10,0,fokus drama klasemen Grup A
+Q4,FAM protes FIFA injury time,D526,Media Malaysia Sorot Pengamanan untuk Suporter Harimau Malaya setelah Laga Kontra Timnas Indonesia: Tertahan 1 Jam di Stadion,semantic#6,0,fokus artikel berbeda / hanya menyebut sekilas
+Q4,FAM protes FIFA injury time,D601,Taktik Pemain Timnas Indonesia Atur Stamina Saat Kalahkan Singapura Dapat Pujian: Tidak Mudah Menjaga Fitnes di Jadwal Padat FIFA ASEAN Cup,semantic#9,0,fokus artikel berbeda / hanya menyebut sekilas
+Q4,FAM protes FIFA injury time,D747,"Nilai Pasarnya Kalah Jauh dari Timnas Indonesia, Striker Naturalisasi Vietnam Layangkan Protes ke Transfermarkt",tfidf#10,0,fokus artikel berbeda / hanya menyebut sekilas
+Q4,FAM protes FIFA injury time,D988,Kata John Herdman soal Tambahan Waktu 7 Menit di Laga Indonesia Vs Bangladesh,tfidf#8,1,Herdman soal tambahan waktu 7 menit
+Q4,FAM protes FIFA injury time,D996,John Herdman Sebut Wasit 4 Ngaku Salah Kasih Tambahan Waktu,tfidf#4,1,wasit 4 mengaku salah memberi tambahan waktu
+Q5,Prabowo nonton final GBK,D368,FIFA ASEAN Cup Digelar di GBK dan SJH Bandung,tfidf#5,0,penetapan stadion tuan rumah
+Q5,Prabowo nonton final GBK,D60,Juara FIFA ASEAN CUP: Hadiah Manis untuk Suporter Indonesia,hybrid#8; semantic#8; tfidf#7,0,fokus suporter; Prabowo disebut soal bonus
+Q5,Prabowo nonton final GBK,D615,"Gianni Infantino Akan Datang ke Indonesia, Bertemu Presiden Prabowo dan Nonton Final FIFA ASEAN Cup 2026 di SUGBK",bm25#4; hybrid#7; tfidf#4,0,fokus rencana kunjungan Infantino
+Q5,Prabowo nonton final GBK,D62,"Indonesia Juara FIFA ASEAN Cup, Prabowo Bakal Kasih Bonus",tfidf#10,1,memberitakan Prabowo menonton langsung & selebrasi di SUGBK
+Q5,Prabowo nonton final GBK,D643,"Viral Gaya Prabowo Saat Timnas Juara, Seskab: Selebrasi Power Ranger",bm25#10; hybrid#6; semantic#7,1,selebrasi Prabowo saat menonton final di GBK
+Q5,Prabowo nonton final GBK,D646,"Di GBK Semua Bahagia, Kecuali...",semantic#6; tfidf#6,0,fokus suasana suporter di GBK
+Q5,Prabowo nonton final GBK,D674,Prabowo Bakal Beri Pemain Timnas Indonesia Bonus Usai Juara FIFA ASEAN Cup 2026,hybrid#10; semantic#9,0,fokus bonus; kehadiran Prabowo di GBK tidak diberitakan
+Q5,Prabowo nonton final GBK,D697,Prabowo Janjikan Bonus untuk Timnas Indonesia Usai Juara FIFA ASEAN Cup 2026,bm25#7; hybrid#5; semantic#5,1,Prabowo menyaksikan langsung final di SUGBK (lead) + janji bonus
+Q5,Prabowo nonton final GBK,D700,Prabowo Bakal Beri Bonus ke Timnas Usai Juara FIFA ASEAN Cup 2026,bm25#5; hybrid#4; semantic#4; tfidf#10,1,Prabowo menyaksikan langsung final di SUGBK (lead) + bonus
+Q5,Prabowo nonton final GBK,D701,Prabowo Gembira Timnas Juara FIFA ASEAN Cup 2026: Tak Kenal Menyerah,bm25#6; tfidf#8,1,pernyataan Prabowo usai final di GBK
+Q5,Prabowo nonton final GBK,D702,Prabowo dan Presiden FIFA Serahkan Trofi Juara ke Timnas Indonesia,bm25#8; tfidf#9,1,Prabowo turun ke lapangan GBK menyerahkan trofi
+Q5,Prabowo nonton final GBK,D729,"Prabowo Hadir di GBK, Nonton Langsung Final Indonesia Vs Thailand",bm25#1; hybrid#1; semantic#2; tfidf#3,1,Prabowo hadir di GBK menonton final
+Q5,Prabowo nonton final GBK,D734,Prabowo Nonton Langsung Final Timnas Indonesia Vs Thailand di GBK,bm25#2; hybrid#2; semantic#1; tfidf#2,1,Prabowo nonton langsung final di GBK
+Q5,Prabowo nonton final GBK,D765,Presiden FIFA Undang Prabowo ke Final Indonesia Vs Thailand di GBK Malam Ini,bm25#3; hybrid#3; semantic#3; tfidf#1,1,Prabowo diundang Presiden FIFA menonton final di GBK
+Q5,Prabowo nonton final GBK,D90,Antusiasme Penonton Indonesia Vs Thailand di GBK: Urusan Kerjaan Gampanglah,bm25#9; hybrid#9; semantic#10,0,fokus antusiasme penonton
+Q6,Elkan Baggott gol final Thailand,D1068,Prediksi Susunan Pemain Indonesia Vs Bangladesh di FIFA ASEAN Cup 2026,tfidf#4,0,prediksi susunan pemain vs Bangladesh
+Q6,Elkan Baggott gol final Thailand,D1082,Prediksi Susunan Pemain Indonesia Vs Bangladesh,tfidf#2,0,prediksi susunan pemain vs Bangladesh
+Q6,Elkan Baggott gol final Thailand,D1093,Prediksi Susunan Pemain Indonesia Saat Lawan Bangladesh Malam Ini,tfidf#3,0,prediksi susunan pemain vs Bangladesh
+Q6,Elkan Baggott gol final Thailand,D156,Bangganya Jay Idzes Melihat Perjuangan Timnas Indonesia Menjuarai FIFA ASEAN Cup 2026: Kalian Pantang Menyerah!,bm25#9; tfidf#1,0,fokus Jay Idzes
+Q6,Elkan Baggott gol final Thailand,D211,Elkan Baggott setelah Raih Gelar FIFA ASEAN Cup 2026: Saya Sangat Bangga Menjadi Orang Indonesia,bm25#6; hybrid#2; semantic#2,1,Baggott setelah final; mencetak gol kedua Indonesia
+Q6,Elkan Baggott gol final Thailand,D217,3 Pemain Timnas Indonesia yang Tampil Paling Menggigit hingga Juara FIFA ASEAN Cup 2026: Kebangkitan Elkan Baggott seusai Blunder,hybrid#10,1,kebangkitan Baggott: gol penyeimbang di final
+Q6,Elkan Baggott gol final Thailand,D227,"Timnas Indonesia Juara FIFA ASEAN Cup 2026, Akhiri Penantian Gelar Selama 35 Tahun",bm25#8; tfidf#6,0,laporan hasil final secara umum
+Q6,Elkan Baggott gol final Thailand,D24,Kata STY soal 5 Pemain Persija Jadi Bagian Timnas Juarai FIFA ASEAN Cup,tfidf#9,0,fokus pemain Persija
+Q6,Elkan Baggott gol final Thailand,D34,"Profil Elkan Baggott, Penyelamat Indonesia di Final ASEAN Cup 2026",bm25#3; hybrid#6; semantic#7,1,profil Baggott pencetak gol penyama kedudukan di final
+Q6,Elkan Baggott gol final Thailand,D4,"Menang Adu Penalti Lawan Thailand, Indonesia Juara FIFA ASEAN Cup 2026",tfidf#8,0,laporan hasil final secara umum
+Q6,Elkan Baggott gol final Thailand,D568,Elkan Baggott Bicara Perjuangan 10 Pemain Timnas Indonesia saat Imbang Vs Malaysia: Semuanya Masih dalam Kendali,tfidf#8,0,fokus artikel berbeda / hanya menyebut sekilas
+Q6,Elkan Baggott gol final Thailand,D582,"5 Pemain Persija Jadi Bagian Timnas Juarai FIFA ASEAN Cup, Ini Kata STY",tfidf#10,0,fokus pemain Persija
+Q6,Elkan Baggott gol final Thailand,D63,Elkan Baggott Usai Timnas Indonesia Juara: Kami Raja ASEAN!,bm25#7; hybrid#7; semantic#3,1,Baggott usai juara; golnya di babak tambahan
+Q6,Elkan Baggott gol final Thailand,D655,"Infografis: Juara ASEAN Cup, Ranking FIFA Indonesia Naik!",bm25#10,0,fokus artikel berbeda / hanya menyebut sekilas
+Q6,Elkan Baggott gol final Thailand,D661,"Beri Selamat untuk Indonesia, Kiper Thailand: Sayang Sekali Tinggal Selangkah",semantic#9,0,fokus artikel berbeda / hanya menyebut sekilas
+Q6,Elkan Baggott gol final Thailand,D663,Sepenting Itu Egy Maulana Vikri,hybrid#9,0,fokus Egy Maulana Vikri
+Q6,Elkan Baggott gol final Thailand,D680,"Final Pahit, Diasingkan, dan Balas Dendam Manis Elkan Baggott",bm25#5; hybrid#4; semantic#4,1,balas dendam Baggott; gol krusial 2-2 di final
+Q6,Elkan Baggott gol final Thailand,D695,Tuntas Dendam Elkan Baggott Usai Timnas Indonesia Juara Kalahkan Thailand,bm25#4; hybrid#5; semantic#5,1,dendam Baggott tuntas; golnya menyamakan 2-2
+Q6,Elkan Baggott gol final Thailand,D699,"Indonesia Juara Kalahkan Thailand, Pembalasan Manis Elkan Baggott",bm25#2; hybrid#3; semantic#6,1,pembalasan Baggott; golnya menyamakan 2-2
+Q6,Elkan Baggott gol final Thailand,D710,"Indonesia vs Thailand 2-2 Usai 120 Menit Duel, Lanjut Adu Penalti",hybrid#8,0,laporan hasil final secara umum
+Q6,Elkan Baggott gol final Thailand,D731,Final FIFA ASEAN Cup: Indonesia Vs Thailand 0-0 di Babak Pertama,semantic#8,0,fokus artikel berbeda / hanya menyebut sekilas
+Q6,Elkan Baggott gol final Thailand,D81,Susunan Pemain Indonesia Vs Thailand di Final FIFA ASEAN Cup 2026,tfidf#7,0,fokus artikel berbeda / hanya menyebut sekilas
+Q6,Elkan Baggott gol final Thailand,D830,Final Indonesia Vs Thailand: Jay Idzes Kawal Garuda dari Jauh,semantic#10,0,fokus artikel berbeda / hanya menyebut sekilas
+Q6,Elkan Baggott gol final Thailand,D84,"Indonesia Vs Thailand: Elkan Baggott Cetak Gol, Skor Jadi 2-2",bm25#1; hybrid#1; semantic#1; tfidf#5,1,laporan gol Baggott menjadikan skor 2-2
+Q7,pemain timnas yang masih berstatus mahasiswa,D1055,Kata-Kata Mitchell Baker usai Debut Impresif Bersama Timnas Indonesia di Piala AFF 2026: Mimpi Jadi Kenyataan!,hybrid#5,0,tidak membahas pemain yang sedang kuliah
+Q7,pemain timnas yang masih berstatus mahasiswa,D106,"Turnamen Baru FIFA di Asia Tenggara sudah diumumkan, PSSI Angkat Bicara Soal FIFA ASEAN Cup",bm25#4; tfidf#4,0,kata mahasiswa/universitas hanya muncul sekilas
+Q7,pemain timnas yang masih berstatus mahasiswa,D107,Jadwal Malaysia Vs Vietnam di FIFA ASEAN Cup 2026: Main Senin Sore di GBK,bm25#7,0,tidak membahas pemain yang sedang kuliah
+Q7,pemain timnas yang masih berstatus mahasiswa,D108,Justin Hubner Tegaskan Status Sebagai El Preman Setelah Bawa Timnas Indonesia Kampiun FIFA ASEAN Cup 2026: Mereka Bukan Level Kami Lagi,hybrid#10,0,tidak membahas pemain yang sedang kuliah
+Q7,pemain timnas yang masih berstatus mahasiswa,D1121,"John Herdman Legawa Justin Hubner Absen, Timnas Indonesia Masih Punya Opsi di Piala AFF 2026",bm25#9; hybrid#4; semantic#5,0,tidak membahas pemain yang sedang kuliah
+Q7,pemain timnas yang masih berstatus mahasiswa,D1145,"Mitchell Baker: Timnas Indonesia Sudah 6 Kali ke Final Piala AFF, Sekarang Waktunya Juara",semantic#9,0,tidak membahas pemain yang sedang kuliah
+Q7,pemain timnas yang masih berstatus mahasiswa,D1176,"Juara Bertahan Menunggu di Grup, Peluang Timnas Indonesia ke Semifinal Piala AFF 2026 Tetap Besar",tfidf#10,0,tidak membahas pemain yang sedang kuliah
+Q7,pemain timnas yang masih berstatus mahasiswa,D1179,Kamboja Vs Singapura: Misi Pecah Kutukan Fase Grup Piala AFF 2026 Dimulai,tfidf#8,0,tidak membahas pemain yang sedang kuliah
+Q7,pemain timnas yang masih berstatus mahasiswa,D20,"Justin Hubner: Hey Kalian Semua, Kamilah Raja Sesungguhnya!",tfidf#7,0,tidak membahas pemain yang sedang kuliah
+Q7,pemain timnas yang masih berstatus mahasiswa,D238,"Pengamat Sebut Timnas Indonesia Bisa Putus Kutukan Runner-up, tapi Ingatkan FIFA ASEAN Cup Beda dengan Piala AFF",tfidf#7,0,fokus artikel berbeda / hanya menyebut sekilas
+Q7,pemain timnas yang masih berstatus mahasiswa,D265,Perbandingan Ranking FIFA Timnas Indonesia Vs Thailand Jelang Final FIFA ASEAN Cup 2026,tfidf#10,0,fokus artikel berbeda / hanya menyebut sekilas
+Q7,pemain timnas yang masih berstatus mahasiswa,D312,Justin Hubner Ajak Suporter Timnas Indonesia Penuhi SUGBK Saat Lawan Thailand di Final FIFA ASEAN Cup 2026,bm25#10,0,tidak membahas pemain yang sedang kuliah
+Q7,pemain timnas yang masih berstatus mahasiswa,D317,Daftar Pemain Timnas Indonesia di FIFA ASEAN Cup,semantic#6,0,tidak membahas pemain yang sedang kuliah
+Q7,pemain timnas yang masih berstatus mahasiswa,D327,"2 Naturalisasi Baru Malaysia Direstui FIFA, Dibawa ke FIFA ASEAN Cup?",bm25#6,0,tidak membahas pemain yang sedang kuliah
+Q7,pemain timnas yang masih berstatus mahasiswa,D342,"Antusias Lakoni Partai Final FIFA ASEAN Cup 2026, Para Pemain Timnas Indonesia Punya Motivasi Berlipat Jelang Vs Thailand",tfidf#9,0,fokus artikel berbeda / hanya menyebut sekilas
+Q7,pemain timnas yang masih berstatus mahasiswa,D395,"Kupas Kekuatan Thailand, Lawan Indonesia di Final Piala AFF",tfidf#6,0,tidak membahas pemain yang sedang kuliah
+Q7,pemain timnas yang masih berstatus mahasiswa,D51,"Indonesia Juara FIFA ASEAN, Euforia Warga Pecah di Kantor Gubernur Jateng",tfidf#3,0,mahasiswa sebagai bagian kerumunan suporter
+Q7,pemain timnas yang masih berstatus mahasiswa,D522,Justin Hubner Pede Timnas Indonesia Masih Punya Peluang Juara FIFA ASEAN Cup 2026: Ini Belum Berakhir!,semantic#8,0,tidak membahas pemain yang sedang kuliah
+Q7,pemain timnas yang masih berstatus mahasiswa,D53,"Juara FIFA ASEAN Cup, 3 Pemain Timnas Indonesia Ini Ternyata Masih Kuliah",bm25#2; hybrid#2; semantic#2; tfidf#2,1,3 pemain timnas masih berstatus mahasiswa
+Q7,pemain timnas yang masih berstatus mahasiswa,D568,Elkan Baggott Bicara Perjuangan 10 Pemain Timnas Indonesia saat Imbang Vs Malaysia: Semuanya Masih dalam Kendali,hybrid#9,0,tidak membahas pemain yang sedang kuliah
+Q7,pemain timnas yang masih berstatus mahasiswa,D59,5 Tantangan John Herdman Bersama Timnas Indonesia di Piala AFF 2026: Upgrade Status Spesialis Runner-up Menjadi Juara,bm25#8,0,tidak membahas pemain yang sedang kuliah
+Q7,pemain timnas yang masih berstatus mahasiswa,D605,3 Anak Kuliahan yang Bawa Indonesia Juara FIFA ASEAN Cup 2026,bm25#1; hybrid#1; semantic#3; tfidf#1,1,3 pemain timnas yang masih kuliah
+Q7,pemain timnas yang masih berstatus mahasiswa,D616,Rizky Ridho Antar Timnas Juara Sambil Berjuang Selesaikan Skripsi,bm25#3; hybrid#3; semantic#4; tfidf#5,1,Rizky Ridho masih menyelesaikan skripsi S1
+Q7,pemain timnas yang masih berstatus mahasiswa,D671,Foto: Debut Impian Mitchell Baker! Hattrick Bawa Timnas Indonesia Pesta 5 Gol atas Kamboja di Piala AFF 2026,semantic#10,0,tidak membahas pemain yang sedang kuliah
+Q7,pemain timnas yang masih berstatus mahasiswa,D848,Final Indonesia Vs Thailand: Catatan Buruk 'Menghantui' Garuda,tfidf#9,0,tidak membahas pemain yang sedang kuliah
+Q7,pemain timnas yang masih berstatus mahasiswa,D883,Jadwal Indonesia Vs Thailand di Final FIFA ASEAN Cup 2026,tfidf#8,0,fokus artikel berbeda / hanya menyebut sekilas
+Q7,pemain timnas yang masih berstatus mahasiswa,D93,"Mitchell Baker: Striker Timnas di FIFA ASEAN Cup, Ternyata Kuliah Finance di AS",hybrid#6; semantic#1,1,Mitchell Baker kuliah di Georgetown University (kata 'mahasiswa' tidak muncul)
+Q7,pemain timnas yang masih berstatus mahasiswa,D978,Perpaduan Pemain Muda dan Senior Timnas Indonesia Dianggap Sempurna untuk Piala AFF 2026,hybrid#8; semantic#7,0,tidak membahas pemain yang sedang kuliah
+Q7,pemain timnas yang masih berstatus mahasiswa,D991,"Banjir Pemain Naturalisasi dan Diaspora di Piala AFF 2026, Pengamat: Bikin Atmosfer Persaingan Makin Seru",bm25#5; hybrid#7,0,tidak membahas pemain yang sedang kuliah
+Q8,Indonesia dipermalukan Vietnam tanpa balas di kandang sendiri,D1182,2 Laga Terakhir Indonesia Gagal Taklukkan Malaysia di SUGBK,bm25#9; tfidf#2,0,laga vs Malaysia
+Q8,Indonesia dipermalukan Vietnam tanpa balas di kandang sendiri,D250,Indonesia Vs Malaysia: Skuad Garuda Akan Serap Energi Besar Suporter,bm25#6; tfidf#6,0,laga vs Malaysia
+Q8,Indonesia dipermalukan Vietnam tanpa balas di kandang sendiri,D484,"Usai Indonesia Dihajar Vietnam, Hubner Saling Sindir dengan Do Hoang Hen",hybrid#8; semantic#1,1,sindiran Hubner usai kalah 0-3 dari Vietnam
+Q8,Indonesia dipermalukan Vietnam tanpa balas di kandang sendiri,D505,"Indonesia Dikalahkan Vietnam, John Herdman Minta Garuda Tetap Fokus",semantic#8,1,tanggapan Herdman usai kalah 0-3
+Q8,Indonesia dipermalukan Vietnam tanpa balas di kandang sendiri,D507,Indonesia Vs Vietnam: Sayap-sayap Lemah Garuda,semantic#9,1,analisis kekalahan 0-3 (sayap lemah)
+Q8,Indonesia dipermalukan Vietnam tanpa balas di kandang sendiri,D519,"Indonesia Digebuk Vietnam, Nadeo: Kami Main Kurang Bagus",hybrid#2; semantic#4,1,Indonesia digebuk Vietnam di hadapan pendukung sendiri
+Q8,Indonesia dipermalukan Vietnam tanpa balas di kandang sendiri,D521,"Nguyen Hai Long Bobol Indonesia, Pamer Patch Emas Vietnam",semantic#3,1,gol Nguyen Hai Long saat Vietnam menang telak
+Q8,Indonesia dipermalukan Vietnam tanpa balas di kandang sendiri,D525,Syarat Indonesia Lolos Semifinal Piala AFF 2026 Usai Digebuk Vietnam,hybrid#10,1,dampak kekalahan: syarat lolos semifinal
+Q8,Indonesia dipermalukan Vietnam tanpa balas di kandang sendiri,D529,"Persiapan Vietnam Biasa Saja, tapi Bisa Bantai Indonesia",semantic#7,1,tanggapan pelatih Vietnam usai membantai Indonesia
+Q8,Indonesia dipermalukan Vietnam tanpa balas di kandang sendiri,D535,Indonesia Vs Vietnam: Skuad Garuda Percaya Diri Tantang Vietnam,semantic#2,0,pratinjau sebelum laga
+Q8,Indonesia dipermalukan Vietnam tanpa balas di kandang sendiri,D545,Indonesia Vs Vietnam: Garuda Penuh Percaya Diri,semantic#6,0,pratinjau sebelum laga
+Q8,Indonesia dipermalukan Vietnam tanpa balas di kandang sendiri,D654,"Rizky Ridho dan Nadeo Argawinata Disorot setelah Timnas Indonesia Tersingkir dari Piala AFF 2026, Presiden Persija Pasang Badan",bm25#1; tfidf#1,0,fokus pembelaan Presiden Persija setelah tersingkir
+Q8,Indonesia dipermalukan Vietnam tanpa balas di kandang sendiri,D704,Indonesia Juara FIFA ASEAN Cup 2026 Usai Kalahkan Thailand Lewat Adu Penalti,tfidf#7,0,bukan tentang kekalahan 0-3 dari Vietnam
+Q8,Indonesia dipermalukan Vietnam tanpa balas di kandang sendiri,D710,"Indonesia vs Thailand 2-2 Usai 120 Menit Duel, Lanjut Adu Penalti",tfidf#10,0,bukan tentang kekalahan 0-3 dari Vietnam
+Q8,Indonesia dipermalukan Vietnam tanpa balas di kandang sendiri,D756,"Tandang ke Singapura, John Herdman Diminta Lebih Teliti Lagi Tentukan Kiper Utama Timnas Indonesia",bm25#5; hybrid#1,1,evaluasi kiper usai kalah 0-3 di kandang
+Q8,Indonesia dipermalukan Vietnam tanpa balas di kandang sendiri,D788,"Masih Ada Kans ke Semifinal Piala AFF 2026, Lini Belakang Timnas Indonesia Jadi PR Paling Krusial Jelang Bertemu Singapura",bm25#3; hybrid#6; tfidf#4,1,dampak & PR lini belakang usai dipermak 0-3
+Q8,Indonesia dipermalukan Vietnam tanpa balas di kandang sendiri,D79,Indonesia Vs Thailand Masih 1-1 di Babak Pertama Extra Time,tfidf#8,0,bukan tentang kekalahan 0-3 dari Vietnam
+Q8,Indonesia dipermalukan Vietnam tanpa balas di kandang sendiri,D796,Rapor Merah Timnas Indonesia setelah Dipermalukan Vietnam 0-3 di Piala AFF 2026: Lengah!,hybrid#9,1,rapor merah usai dipermalukan 0-3
+Q8,Indonesia dipermalukan Vietnam tanpa balas di kandang sendiri,D802,"Nadeo Argawinata Jadi Sorotan usai Timnas Indonesia Dilibas Vietnam, Pengamat: Jangan Hanya Salahkan Kiper",semantic#10,1,sorotan Nadeo usai dilibas Vietnam
+Q8,Indonesia dipermalukan Vietnam tanpa balas di kandang sendiri,D810,"Timnas Indonesia Dibantai Vietnam di Piala AFF 2026, Luciano Leandro Menyoroti Titik Lemah Tim Garuda",hybrid#4,1,analisis titik lemah usai dibantai Vietnam
+Q8,Indonesia dipermalukan Vietnam tanpa balas di kandang sendiri,D819,Syarat Timnas Indonesia Lolos ke Semifinal Piala AFF 2026 Setelah Digasak Vietnam: Harapan Masih Terbuka,bm25#4; tfidf#3,1,syarat lolos setelah digasak Vietnam
+Q8,Indonesia dipermalukan Vietnam tanpa balas di kandang sendiri,D823,"Timnas Indonesia Tak Berkutik saat Hadapi Vietnam di Piala AFF 2026, Nadeo dan Thom Haye Sepakat Wajib Bangkit di Singapura",bm25#10; hybrid#7,1,tanggapan Nadeo & Thom Haye atas kekalahan
+Q8,Indonesia dipermalukan Vietnam tanpa balas di kandang sendiri,D827,3 Pemain Timnas Indonesia yang Tampil Buruk saat Dilibas Vietnam: Rapor Merah Sektor Pertahanan,tfidf#9,1,pemain yang tampil buruk saat dilibas Vietnam
+Q8,Indonesia dipermalukan Vietnam tanpa balas di kandang sendiri,D831,"Pertahanan Timnas Indonesia Ambruk di Hadapan Vietnam, Rizky Ridho Berbesar Hati Menerima Kritik dan Siap Bertanggung Jawab",hybrid#3; semantic#5,1,pertahanan ambruk; Rizky Ridho terima kritik
+Q8,Indonesia dipermalukan Vietnam tanpa balas di kandang sendiri,D839,"Ekspresi Pemain Timnas Indonesia usai Dipermalukan Vietnam 0-3: Berjalan Gontai, John Herdman Ajak Ngobrol Rizky Ridho dan Nadeo",bm25#8; hybrid#5,1,ekspresi pemain usai dipermalukan 0-3
+Q8,Indonesia dipermalukan Vietnam tanpa balas di kandang sendiri,D84,"Indonesia Vs Thailand: Elkan Baggott Cetak Gol, Skor Jadi 2-2",tfidf#9,0,bukan tentang kekalahan 0-3 dari Vietnam
+Q8,Indonesia dipermalukan Vietnam tanpa balas di kandang sendiri,D846,Klasemen Piala AFF 2026: Timnas Indonesia Melorot di Grup A usai Dihajar Vietnam,bm25#7,1,klasemen usai dihajar Vietnam 0-3
+Q8,Indonesia dipermalukan Vietnam tanpa balas di kandang sendiri,D92,Pelatih dan Penyerang Vietnam Optimistis Kembali Libas Thailand dan Juara Piala AFF 2026: Mari Ukir Sejarah Lagi!,bm25#2; tfidf#5,0,fokus final Vietnam vs Thailand
+Q9,cara menonton siaran pertandingan secara daring,D1040,Kick Off Indonesia Vs Bangladesh Jam Berapa? Ini Jadwal-Cara Nontonnya,tfidf#2,1,jadwal & cara nonton (live streaming Vidio)
+Q9,cara menonton siaran pertandingan secara daring,D1056,Indonesia Vs Bangladesh Disiarkan di TV Mana? Cek Jadwal dan Jam Kick Off,hybrid#10,1,saluran TV + live streaming Vidio
+Q9,cara menonton siaran pertandingan secara daring,D1060,Link Live Streaming Indonesia Vs Bangladesh dan Cara Nontonnya,bm25#1; hybrid#1; semantic#1; tfidf#4,1,link live streaming & cara nonton
+Q9,cara menonton siaran pertandingan secara daring,D1062,Indonesia Vs Bangladesh Tayang di TV Mana? Cek Siaran Langsung Malam Ini,hybrid#5; semantic#3,1,siaran langsung TV & layanan streaming
+Q9,cara menonton siaran pertandingan secara daring,D1107,Tempat Nonton Live Streaming Piala AFF 2026: Timnas Indonesia Vs Kamboja,hybrid#8,1,link live streaming vs Kamboja
+Q9,cara menonton siaran pertandingan secara daring,D1109,"Jadwal Siaran Langsung Timnas Indonesia Vs Kamboja di Piala AFF 2026, Tonton di RCTI",hybrid#9,1,siaran RCTI + live streaming Vision+
+Q9,cara menonton siaran pertandingan secara daring,D1123,"Jadwal Siaran Langsung Piala AFF 2026: Timnas Indonesia Vs Kamboja, Tonton di RCTI",bm25#10,1,siaran RCTI + live streaming Vision+
+Q9,cara menonton siaran pertandingan secara daring,D276,"Jadwal Bola Malam Ini 25-26 September 2026, Cek Jam Kick off-Link Nontonnya!",semantic#4,1,jadwal bola dengan link live streaming
+Q9,cara menonton siaran pertandingan secara daring,D347,Ini Pemegang Hak Siar FIFA ASEAN Cup 2026,semantic#8,1,pilihan tayangan termasuk OTT Vidio
+Q9,cara menonton siaran pertandingan secara daring,D601,Taktik Pemain Timnas Indonesia Atur Stamina Saat Kalahkan Singapura Dapat Pujian: Tidak Mudah Menjaga Fitnes di Jadwal Padat FIFA ASEAN Cup,semantic#9,0,fokus stamina pemain
+Q9,cara menonton siaran pertandingan secara daring,D605,3 Anak Kuliahan yang Bawa Indonesia Juara FIFA ASEAN Cup 2026,tfidf#1,0,fokus pemain yang kuliah
+Q9,cara menonton siaran pertandingan secara daring,D740,11 Lokasi Nobar Final Indonesia Vs Thailand di Surabaya,semantic#10,0,"lokasi nonton bareng (luring), bukan daring"
+Q9,cara menonton siaran pertandingan secara daring,D755,Timnas Indonesia Vs Thailand Malam Ini Jam Berapa? Ini Link Live-nya!,bm25#3; hybrid#3; semantic#5; tfidf#8,1,link live streaming Vidio
+Q9,cara menonton siaran pertandingan secara daring,D759,Link Live Streaming Indonesia Vs Thailand di Final FIFA ASEAN Cup 2026,hybrid#6; semantic#7,1,link live streaming final
+Q9,cara menonton siaran pertandingan secara daring,D761,Cara Nonton Indonesia Vs Thailand di Final FIFA ASEAN dan Link Streamingnya,bm25#6; hybrid#4; tfidf#9,1,cara nonton & link streaming final
+Q9,cara menonton siaran pertandingan secara daring,D769,"Indonesia Vs Thailand Malam Ini Main Jam Berapa? Ini Link-nya, Jangan Sampai Terlewat!",hybrid#7; semantic#6,1,link live streaming Vidio
+Q9,cara menonton siaran pertandingan secara daring,D771,"Link Live Streaming Indonesia Vs Thailand Malam Ini, Cek di Sini",bm25#5; hybrid#2; semantic#2; tfidf#3,1,link live streaming final
+Q9,cara menonton siaran pertandingan secara daring,D783,Indonesia Vs Thailand Tayang di TV Mana? Cek Jadwal dan Jam Kick Off,bm25#4; tfidf#7,1,siaran TV & layanan live streaming resmi
+Q9,cara menonton siaran pertandingan secara daring,D792,"Jadwal Siaran Langsung Piala AFF 2026: Singapura Vs Timnas Indonesia, Tonton di RCTI",bm25#7,1,siaran RCTI + streaming YouTube/Vision+
+Q9,cara menonton siaran pertandingan secara daring,D80,"Live Streaming Indonesia Vs Thailand di Final FIFA ASEAN Cup, Kick Off 20.00 WIB",bm25#9; tfidf#5,1,link live streaming final
+Q9,cara menonton siaran pertandingan secara daring,D807,Kick Off Indonesia Vs Thailand Jam Berapa? Ini Jadwal-Cara Nontonnya,bm25#2; tfidf#6,1,cara nonton: live streaming Vidio
+Q9,cara menonton siaran pertandingan secara daring,D835,Ini Link Live Streaming Piala AFF 2026: Timnas Indonesia Vs Vietnam,tfidf#10,1,link live streaming vs Vietnam
+Q9,cara menonton siaran pertandingan secara daring,D864,Jadwal Siaran Langsung Piala AFF 2026 Hari Ini: Timnas Indonesia Vs Vietnam di RCTI,tfidf#8,1,siaran RCTI + live streaming YouTube
+Q9,cara menonton siaran pertandingan secara daring,D933,"Jadwal Siaran Langsung Piala AFF 2026 Hari Ini: Timor Leste Vs Timnas Indonesia, Tonton di RCTI",bm25#8,1,siaran RCTI + streaming YouTube/Vision+
+Q10,pemain yang kecapekan karena jadwal padat antara klub dan tim nasional,D106,"Turnamen Baru FIFA di Asia Tenggara sudah diumumkan, PSSI Angkat Bicara Soal FIFA ASEAN Cup",tfidf#6,0,tidak membahas kelelahan pemain akibat jadwal
+Q10,pemain yang kecapekan karena jadwal padat antara klub dan tim nasional,D111,"Borong 5 Gol, Mitchell Baker Masuk Buku Rekor Timnas Indonesia",hybrid#10,0,tidak membahas kelelahan pemain akibat jadwal
+Q10,pemain yang kecapekan karena jadwal padat antara klub dan tim nasional,D1117,Jadwal Timnas Indonesia Vs Kamboja di Piala AFF 2026: Perjuangan Garuda Dimulai dari Pakansari,tfidf#8,0,fokus artikel berbeda / hanya menyebut sekilas
+Q10,pemain yang kecapekan karena jadwal padat antara klub dan tim nasional,D1174,"Jadwal Bentrok dengan Pramusim Eropa, Justin Hubner Tak Dilepas Klub ke Timnas Indonesia untuk Piala AFF 2026",hybrid#5,0,"bentrok jadwal klub vs timnas, tetapi bukan soal kelelahan"
+Q10,pemain yang kecapekan karena jadwal padat antara klub dan tim nasional,D131,"Cerita Joey Pelupessy Ingin Ikut Perayaan Juara FIFA ASEAN Cup di Jakarta, tapi Harus Buru-Buru ke Bandara",tfidf#2,0,"perjalanan kembali ke klub, bukan kelelahan"
+Q10,pemain yang kecapekan karena jadwal padat antara klub dan tim nasional,D135,"Kembali ke Eropa usai Juara FIFA ASEAN Cup 2026, Ini Jadwal Pemain Abroad Timnas Indonesia Akhir Pekan Nanti",tfidf#9,0,fokus artikel berbeda / hanya menyebut sekilas
+Q10,pemain yang kecapekan karena jadwal padat antara klub dan tim nasional,D196,John Herdman Minta Suporter Tetap ke GBK untuk Dukung Timnas Indonesia,tfidf#6,0,fokus artikel berbeda / hanya menyebut sekilas
+Q10,pemain yang kecapekan karena jadwal padat antara klub dan tim nasional,D24,Kata STY soal 5 Pemain Persija Jadi Bagian Timnas Juarai FIFA ASEAN Cup,semantic#8,0,kata 'melelahkan' hanya kutipan sekilas
+Q10,pemain yang kecapekan karena jadwal padat antara klub dan tim nasional,D263,"Beto Goncalves Bicara Lini Depan Timnas Indonesia di FIFA ASEAN Cup 2026, Puji Quintrick Mitchell Baker",semantic#7,0,tidak membahas kelelahan pemain akibat jadwal
+Q10,pemain yang kecapekan karena jadwal padat antara klub dan tim nasional,D305,Kevin Diks: Waktunya Fokus ke FIFA ASEAN Cup!,bm25#5; tfidf#9,0,tidak membahas kelelahan pemain akibat jadwal
+Q10,pemain yang kecapekan karena jadwal padat antara klub dan tim nasional,D307,"Baru 21 Pemain Gabung Timnas, Kurang Dean James, Verdonk, Yakob",semantic#5,0,kedatangan pemain ke TC
+Q10,pemain yang kecapekan karena jadwal padat antara klub dan tim nasional,D312,Justin Hubner Ajak Suporter Timnas Indonesia Penuhi SUGBK Saat Lawan Thailand di Final FIFA ASEAN Cup 2026,tfidf#3,0,fokus artikel berbeda / hanya menyebut sekilas
+Q10,pemain yang kecapekan karena jadwal padat antara klub dan tim nasional,D317,Daftar Pemain Timnas Indonesia di FIFA ASEAN Cup,semantic#2,0,daftar pemain
+Q10,pemain yang kecapekan karena jadwal padat antara klub dan tim nasional,D318,"Timnas Tampil di FIFA ASEAN Cup, Kevin Diks: Dukungan Fans Jadi Energi Besar",bm25#4; tfidf#8,0,tidak membahas kelelahan pemain akibat jadwal
+Q10,pemain yang kecapekan karena jadwal padat antara klub dan tim nasional,D326,Media Spanyol Prediksi Emil Audero Kembali Jadi Pilihan Pertama Timnas Indonesia di Final FIFA ASEAN Cup 2026,tfidf#3,0,tidak membahas kelelahan pemain akibat jadwal
+Q10,pemain yang kecapekan karena jadwal padat antara klub dan tim nasional,D328,Resmi! Ini Daftar 23 Pemain Timnas Indonesia di FIFA ASEAN Cup,semantic#3,0,daftar pemain
+Q10,pemain yang kecapekan karena jadwal padat antara klub dan tim nasional,D339,FIFA ASEAN Cup: Pelatih Timnas Indonesia John Herdman Pantau Pemain Cedera!,semantic#6,0,pemantauan pemain cedera
+Q10,pemain yang kecapekan karena jadwal padat antara klub dan tim nasional,D357,"Timnas Indonesia Kekuatan Penuh di FIFA ASEAN Cup, Ini Target PSSI",bm25#6; hybrid#4,0,tidak membahas kelelahan pemain akibat jadwal
+Q10,pemain yang kecapekan karena jadwal padat antara klub dan tim nasional,D361,"FIFA ASEAN Cup: Timnas Indonesia Kekuatan Penuh, Targetnya?",bm25#7,0,tidak membahas kelelahan pemain akibat jadwal
+Q10,pemain yang kecapekan karena jadwal padat antara klub dan tim nasional,D372,Jadwal Lengkap Timnas Indonesia di Tahun 2026,bm25#10,0,daftar agenda timnas 2026
+Q10,pemain yang kecapekan karena jadwal padat antara klub dan tim nasional,D5,"Bolak-balik Persija-Timnas Indonesia, Rizky Ridho Kelelahan",bm25#1; hybrid#2; semantic#4; tfidf#1,1,Rizky Ridho kelelahan bolak-balik Persija–Timnas
+Q10,pemain yang kecapekan karena jadwal padat antara klub dan tim nasional,D539,Jadwal Tayang dan Prediksi Susunan Pemain Timnas Indonesia Vs Vietnam,semantic#9,0,tidak membahas kelelahan pemain akibat jadwal
+Q10,pemain yang kecapekan karena jadwal padat antara klub dan tim nasional,D54,Gelar FIFA ASEAN Cup Jadi Kado Ulang Tahun Kevin Diks,tfidf#4,0,tidak membahas kelelahan pemain akibat jadwal
+Q10,pemain yang kecapekan karena jadwal padat antara klub dan tim nasional,D554,Cara Verdonk Atasi Perbedaan Waktu Jakarta dan Lille,bm25#9; hybrid#3; semantic#10,1,kelelahan perjalanan & beda zona waktu Jakarta–Lille (Verdonk)
+Q10,pemain yang kecapekan karena jadwal padat antara klub dan tim nasional,D569,FIFA Matchday: Ini Jadwal Timnas Indonesia Vs Yordania,hybrid#9,0,tidak membahas kelelahan pemain akibat jadwal
+Q10,pemain yang kecapekan karena jadwal padat antara klub dan tim nasional,D573,Gelar FIFA ASEAN Cup Bisa Menginspirasi Anak-anak Indonesia,tfidf#5,0,tidak membahas kelelahan pemain akibat jadwal
+Q10,pemain yang kecapekan karena jadwal padat antara klub dan tim nasional,D601,Taktik Pemain Timnas Indonesia Atur Stamina Saat Kalahkan Singapura Dapat Pujian: Tidak Mudah Menjaga Fitnes di Jadwal Padat FIFA ASEAN Cup,bm25#3; hybrid#1; semantic#1; tfidf#10,1,menjaga stamina/kebugaran di jadwal padat turnamen
+Q10,pemain yang kecapekan karena jadwal padat antara klub dan tim nasional,D70,"Rapor Pemain Timnas Indonesia di Eropa Tadi Malam: Emil Audero Terganggu Ulah Suporter, Dean James Catatkan Assist",hybrid#6,0,tidak membahas kelelahan pemain akibat jadwal
+Q10,pemain yang kecapekan karena jadwal padat antara klub dan tim nasional,D745,Timnas Malaysia Kehilangan Dua Amunisi Jelang Hadapi Laga Krusial ke Semifinal Piala AFF 2026,bm25#8,0,tidak membahas kelelahan pemain akibat jadwal
+Q10,pemain yang kecapekan karena jadwal padat antara klub dan tim nasional,D783,Indonesia Vs Thailand Tayang di TV Mana? Cek Jadwal dan Jam Kick Off,hybrid#8,0,tidak membahas kelelahan pemain akibat jadwal
+Q10,pemain yang kecapekan karena jadwal padat antara klub dan tim nasional,D798,"Terbongkar! Resep Rahasia Kim Sang-sik Bantai Timnas Indonesia 3-0 di Piala AFF 2026, Kuncinya Ada di Pemilihan Pemain",tfidf#7,0,fokus artikel berbeda / hanya menyebut sekilas
+Q10,pemain yang kecapekan karena jadwal padat antara klub dan tim nasional,D799,"Indonesia Vs Thailand: Final Bernuansa Inggris, Beraroma Concacaf",hybrid#7,0,tidak membahas kelelahan pemain akibat jadwal
+Q10,pemain yang kecapekan karena jadwal padat antara klub dan tim nasional,D834,Final ASEAN Cup 2026: Duel Taktik Herdman Vs Hudson di SUGBK,tfidf#7,0,tidak membahas kelelahan pemain akibat jadwal
+Q10,pemain yang kecapekan karena jadwal padat antara klub dan tim nasional,D987,"Bawa-Bawa Persib, Media Vietnam Tuding AFC Beri Keuntungan untuk Timnas Indonesia di Piala AFF 2026",bm25#2,0,tudingan soal penyusunan jadwal AFC
+Q11,reaksi pelatih lawan setelah timnya kalah di partai puncak,D105,"Thailand Kalah Jelang Final FIFA ASEAN Cup, Pelatih Sebut-sebut Rotasi",bm25#9; hybrid#4,0,pelatih Thailand usai kalah dari Filipina (fase grup)
+Q11,reaksi pelatih lawan setelah timnya kalah di partai puncak,D1050,Indonesia Vs Bangladesh Bertepatan Peringatan Tragedi Kanjuruhan,tfidf#4,0,bukan tanggapan pelatih lawan setelah kalah di final
+Q11,reaksi pelatih lawan setelah timnya kalah di partai puncak,D1170,Respons Kevin Diks Saat Nama STY Menggema di SUGBK,hybrid#6; tfidf#3,0,bukan tanggapan pelatih lawan setelah kalah di final
+Q11,reaksi pelatih lawan setelah timnya kalah di partai puncak,D120,FIFA ASEAN Cup: Thailand Simpan Pilar Utama Agar Bugar di Final,semantic#9,0,rotasi pemain Thailand jelang final
+Q11,reaksi pelatih lawan setelah timnya kalah di partai puncak,D126,Reaksi Pelatih Malaysia Usai Gagal ke Final FIFA ASEAN Cup 2026,bm25#7; hybrid#9; tfidf#5,0,pelatih Malaysia gagal ke final (bukan kalah di final)
+Q11,reaksi pelatih lawan setelah timnya kalah di partai puncak,D136,Asisten Pelatih Bangladesh Asal Vietnam Pertanyakan Tambahan Waktu 7 Menit,semantic#10,0,bukan tanggapan pelatih lawan setelah kalah di final
+Q11,reaksi pelatih lawan setelah timnya kalah di partai puncak,D175,FIFA ASEAN Cup 2026: Janji Pelatih Bangladesh Bakal Kejutkan Indonesia,bm25#6,0,bukan tanggapan pelatih lawan setelah kalah di final
+Q11,reaksi pelatih lawan setelah timnya kalah di partai puncak,D183,Pelatih Bangladesh Takjub dengan GBK: Sampai Ingin Tidur di Sini,bm25#5; hybrid#5; tfidf#8,0,bukan tanggapan pelatih lawan setelah kalah di final
+Q11,reaksi pelatih lawan setelah timnya kalah di partai puncak,D350,Justin Hubner Sebut Laga Timnas Indonesia 9-2 Bangladesh Paling Gila Dalam Kariernya,tfidf#10,0,fokus artikel berbeda / hanya menyebut sekilas
+Q11,reaksi pelatih lawan setelah timnya kalah di partai puncak,D360,Reaksi Pelatih Malaysia setelah Timnya Gagal ke Final FIFA ASEAN Cup: Ada Suka dan Duka dalam Olahraga,bm25#1; hybrid#2; semantic#8; tfidf#1,0,pelatih Malaysia gagal ke final (bukan kalah di final)
+Q11,reaksi pelatih lawan setelah timnya kalah di partai puncak,D421,Rizky Ridho di Hadapan Suporter: Saya Tahu Kecewakan Kalian,tfidf#6,0,bukan tanggapan pelatih lawan setelah kalah di final
+Q11,reaksi pelatih lawan setelah timnya kalah di partai puncak,D46,Pelatih Thailand Tak Masalah Kalah Adu Penalti: Sebuah Perjudian,semantic#5,1,pelatih Thailand tanggapi kekalahan adu penalti di final
+Q11,reaksi pelatih lawan setelah timnya kalah di partai puncak,D465,Awas! Pengamat Prediksi Duel Kontra Timnas Indonesia Bakal Jadi Puncak Performa Bangladesh di FIFA ASEAN Cup 2026,bm25#4; tfidf#10,0,bukan tanggapan pelatih lawan setelah kalah di final
+Q11,reaksi pelatih lawan setelah timnya kalah di partai puncak,D49,Reaksi Pelatih Thailand Usai Dikalahkan Indonesia,bm25#2; hybrid#1; semantic#2; tfidf#2,1,reaksi pelatih Thailand Anthony Hudson usai kalah di final
+Q11,reaksi pelatih lawan setelah timnya kalah di partai puncak,D56,Pemain Thailand Minta Maaf Gagal Cetak Gol Penalti,semantic#7,0,pemain (bukan pelatih) Thailand minta maaf
+Q11,reaksi pelatih lawan setelah timnya kalah di partai puncak,D611,Tingkah 'Unik' Justin Hubner Bikin Suporter Thailand Geram,semantic#1,0,fokus tingkah Justin Hubner
+Q11,reaksi pelatih lawan setelah timnya kalah di partai puncak,D648,"Netizen Kompak Berdoa untuk Timnas Indonesia, Umi Pipik Baca 1.000 Sholawat",semantic#3,0,fokus doa netizen
+Q11,reaksi pelatih lawan setelah timnya kalah di partai puncak,D759,Link Live Streaming Indonesia Vs Thailand di Final FIFA ASEAN Cup 2026,bm25#10,0,bukan tanggapan pelatih lawan setelah kalah di final
+Q11,reaksi pelatih lawan setelah timnya kalah di partai puncak,D803,Siaran Langsung Final FIFA ASEAN Cup 2026 Malam Ini: Indonesia Vs Thailand,tfidf#7,0,bukan tanggapan pelatih lawan setelah kalah di final
+Q11,reaksi pelatih lawan setelah timnya kalah di partai puncak,D817,"Melawan Thailand di Final FIFA ASEAN Cup, Indonesia Berharap Keajaiban!",hybrid#10,0,bukan tanggapan pelatih lawan setelah kalah di final
+Q11,reaksi pelatih lawan setelah timnya kalah di partai puncak,D845,Final FIFA ASEAN Cup: Adu Taktik 2 Pelatih Rival Lama dari Amerika Utara,bm25#8; hybrid#3,0,bukan tanggapan pelatih lawan setelah kalah di final
+Q11,reaksi pelatih lawan setelah timnya kalah di partai puncak,D869,"Kevin Diks Terbiasa Menang di Final, Yakin Indonesia Kalahkan Thailand",semantic#4,0,bukan tanggapan pelatih lawan setelah kalah di final
+Q11,reaksi pelatih lawan setelah timnya kalah di partai puncak,D871,Kevin Diks Andalkan Pengalaman Final untuk Bantu Indonesia Taklukkan Thailand,semantic#6,0,bukan tanggapan pelatih lawan setelah kalah di final
+Q11,reaksi pelatih lawan setelah timnya kalah di partai puncak,D883,Jadwal Indonesia Vs Thailand di Final FIFA ASEAN Cup 2026,tfidf#7,0,fokus artikel berbeda / hanya menyebut sekilas
+Q11,reaksi pelatih lawan setelah timnya kalah di partai puncak,D885,Herdman Tak Pusingkan Sejarah Buruk Indonesia saat Hadapi Thailand,hybrid#7,0,bukan tanggapan pelatih lawan setelah kalah di final
+Q11,reaksi pelatih lawan setelah timnya kalah di partai puncak,D906,Jadwal Final FIFA ASEAN Cup 2026: Indonesia Vs Thailand Main Kapan?,bm25#3,0,bukan tanggapan pelatih lawan setelah kalah di final
+Q11,reaksi pelatih lawan setelah timnya kalah di partai puncak,D928,Jadwal Timnas Indonesia Vs Thailand di Final FIFA ASEAN Cup 2026,tfidf#8,0,fokus artikel berbeda / hanya menyebut sekilas
+Q11,reaksi pelatih lawan setelah timnya kalah di partai puncak,D945,John Herdman Beri Pesan Ini untuk Pemain Timnas Indonesia,hybrid#8,0,bukan tanggapan pelatih lawan setelah kalah di final
+Q11,reaksi pelatih lawan setelah timnya kalah di partai puncak,D97,"Final FIFA ASEAN Cup: Garuda Bidik Sejarah, Thailand Incar Dominasi",tfidf#9,0,bukan tanggapan pelatih lawan setelah kalah di final
+Q12,turnamen baru yang dibuat FIFA untuk negara Asia Tenggara,D106,"Turnamen Baru FIFA di Asia Tenggara sudah diumumkan, PSSI Angkat Bicara Soal FIFA ASEAN Cup",bm25#4; hybrid#3; semantic#2; tfidf#7,1,pengumuman pembentukan FIFA ASEAN Cup
+Q12,turnamen baru yang dibuat FIFA untuk negara Asia Tenggara,D121,"Erick Thohir Ungkap Dampak Besar FIFA ASEAN Cup 2026, Gelar yang Diraih Timnas Indonesia: Jika ASEAN Makin Kuat, Semua Negara Diuntungkan",bm25#9,0,fokus dampak setelah Indonesia juara
+Q12,turnamen baru yang dibuat FIFA untuk negara Asia Tenggara,D20,"Justin Hubner: Hey Kalian Semua, Kamilah Raja Sesungguhnya!",bm25#8; hybrid#10,0,bukan tentang pembentukan/konsep turnamen
+Q12,turnamen baru yang dibuat FIFA untuk negara Asia Tenggara,D26,Bagaimana Nasib FIFA ASEAN Cup kalau Gianni Infantino Lengser?,tfidf#8,0,fokus masa depan turnamen
+Q12,turnamen baru yang dibuat FIFA untuk negara Asia Tenggara,D296,"Maarten Paes Sebut FIFA ASEAN Cup Turnamen Penting, Ini Alasannya",bm25#7; hybrid#5; semantic#8,0,fokus opini Maarten Paes
+Q12,turnamen baru yang dibuat FIFA untuk negara Asia Tenggara,D30,Ranking FIFA Terbaru: Indonesia Posisi Berapa di ASEAN?,bm25#6; hybrid#8,0,bukan tentang pembentukan/konsep turnamen
+Q12,turnamen baru yang dibuat FIFA untuk negara Asia Tenggara,D302,"FIFA ASEAN Cup 2026: Format, Jadwal, dan Bedanya dengan Piala AFF",bm25#10; hybrid#9; tfidf#3,1,format & perbedaan turnamen baru dengan Piala AFF
+Q12,turnamen baru yang dibuat FIFA untuk negara Asia Tenggara,D320,6 Data Fakta FIFA ASEAN Cup: Format Kompetisi dan Waktu Penyelenggaraan,semantic#9,1,data fakta format turnamen perdana FIFA
+Q12,turnamen baru yang dibuat FIFA untuk negara Asia Tenggara,D333,Prediksi ASEAN Football: Indonesia Jadi Finalis FIFA ASEAN Cup,tfidf#2,0,fokus prediksi finalis
+Q12,turnamen baru yang dibuat FIFA untuk negara Asia Tenggara,D368,FIFA ASEAN Cup Digelar di GBK dan SJH Bandung,semantic#5,0,fokus penetapan stadion
+Q12,turnamen baru yang dibuat FIFA untuk negara Asia Tenggara,D374,"Mengenal FIFA ASEAN Cup, 'Mainan' Baru Infantino di Sepakbola Asia Tenggara",hybrid#7; semantic#4,1,mengenal FIFA ASEAN Cup sebagai turnamen baru Infantino
+Q12,turnamen baru yang dibuat FIFA untuk negara Asia Tenggara,D376,FIFA ASEAN Cup Digelar September-Oktober 2026,hybrid#6; semantic#7; tfidf#10,1,FIFA merilis jadwal turnamen baru
+Q12,turnamen baru yang dibuat FIFA untuk negara Asia Tenggara,D384,Ketum PSSI Benarkan Indonesia Calon Tuan Rumah FIFA ASEAN Cup 2026,bm25#3; hybrid#4; semantic#6; tfidf#6,0,fokus pencalonan tuan rumah
+Q12,turnamen baru yang dibuat FIFA untuk negara Asia Tenggara,D389,FIFA Luncurkan Turnamen Baru: FIFA ASEAN Cup,bm25#1; hybrid#1; semantic#1; tfidf#5,1,FIFA luncurkan turnamen baru FIFA ASEAN Cup
+Q12,turnamen baru yang dibuat FIFA untuk negara Asia Tenggara,D391,"FIFA Luncurkan ASEAN Cup, Bagaimana Nasib Piala AFF?",bm25#2; hybrid#2; semantic#3; tfidf#9,1,peluncuran FIFA ASEAN Cup & nasib Piala AFF
+Q12,turnamen baru yang dibuat FIFA untuk negara Asia Tenggara,D557,Link Live Streaming FIFA ASEAN Cup 2026: Malaysia Vs Timnas Indonesia,tfidf#3,0,fokus artikel berbeda / hanya menyebut sekilas
+Q12,turnamen baru yang dibuat FIFA untuk negara Asia Tenggara,D571,"Piala Asia Menanti Garuda Usai Juara ASEAN Cup 2026, Ini Jadwalnya",semantic#10,0,bukan tentang pembentukan/konsep turnamen
+Q12,turnamen baru yang dibuat FIFA untuk negara Asia Tenggara,D646,"Di GBK Semua Bahagia, Kecuali...",tfidf#4,0,bukan tentang pembentukan/konsep turnamen
+Q12,turnamen baru yang dibuat FIFA untuk negara Asia Tenggara,D65,Justin Hubner: Indonesia 'King' Sesungguhnya,bm25#5,0,bukan tentang pembentukan/konsep turnamen
+Q12,turnamen baru yang dibuat FIFA untuk negara Asia Tenggara,D668,Garuda Raja Sepak Bola ASEAN,tfidf#10,0,fokus artikel berbeda / hanya menyebut sekilas
+Q12,turnamen baru yang dibuat FIFA untuk negara Asia Tenggara,D853,"Piala AFF 2026: Ogah Pikirkan Permainan Provokatif Vietnam, John Herdman dan Rizky Ridho Pilih Fokus Incar Kemenangan",tfidf#1,0,bukan tentang pembentukan/konsep turnamen
+Q12,turnamen baru yang dibuat FIFA untuk negara Asia Tenggara,D887,Rekor Pertemuan Timnas Indonesia Vs Vietnam Jelang Bentrok di Piala AFF 2026: Skuad Garuda Masih Unggul,tfidf#8,0,fokus artikel berbeda / hanya menyebut sekilas
+Q12,turnamen baru yang dibuat FIFA untuk negara Asia Tenggara,D966,"Intip Tur Trofi Piala AFF 2026, Piala yang Bisa Bikin Timnas Indonesia Cetak Sejarah",tfidf#6,0,fokus artikel berbeda / hanya menyebut sekilas

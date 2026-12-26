@@ -1,0 +1,99 @@
+{% from "_garuda.html" import garuda_nav_emblem %}
+{% if is_fragment %}
+  {% block fragment_main %}{% endblock %}
+{% else %}
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{ page_title or "GarudaSearch — Modern Semantic IR Studio" }}</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  {% if not is_embedded %}
+  <link rel="stylesheet" href="/static/style.css">
+  {% endif %}
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-bar">
+      <a class="brand-link" href="/">
+        {{ garuda_nav_emblem() }}
+        <span class="brand-text">
+          <span class="brand-name">GARUDA<span>SEARCH</span></span>
+          <span class="brand-sub">Semantic IR Studio</span>
+        </span>
+      </a>
+
+      <nav class="nav-pills" aria-label="Navigasi utama">
+        <a href="/" data-nav="cari" class="{% if active_page == 'cari' %}is-active{% endif %}" {% if active_page == 'cari' %}aria-current="page"{% endif %}>
+          Eksplorasi
+        </a>
+        <a href="/arsitektur" data-nav="arsitektur" class="{% if active_page == 'cara_kerja' %}is-active{% endif %}" {% if active_page == 'cara_kerja' %}aria-current="page"{% endif %}>
+          Arsitektur &amp; RRF
+        </a>
+        <a href="/benchmark" data-nav="benchmark" class="{% if active_page == 'evaluasi' %}is-active{% endif %}" {% if active_page == 'evaluasi' %}aria-current="page"{% endif %}>
+          Benchmark
+        </a>
+      </nav>
+
+      <div class="nav-status" title="Model embedding aktif di CPU">
+        <span class="live-dot" aria-hidden="true"></span>
+        <span class="mono">1.177 Dok · E5-384D</span>
+      </div>
+    </div>
+  </header>
+
+  {% block main %}{% endblock %}
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-top">
+        <div>
+          <h4>GarudaSearch Semantic Studio</h4>
+          <p style="font-size:0.86rem;line-height:1.65">
+            Sistem <strong>Modern Information Retrieval</strong> (Semantic Search &amp; Hybrid RRF) dibandingkan dengan Okapi BM25 dan TF-IDF (VSM) pada korpus berita Timnas Indonesia.
+          </p>
+          <p style="font-size:0.78rem;color:#94a3b8;margin-top:8px">
+            Catatan metodologi: sistem menghitung kedekatan representasi vektor 384 dimensi, bukan memahami makna seperti manusia.
+          </p>
+        </div>
+
+        <div>
+          <h4>Navigasi Studio</h4>
+          <ul class="footer-links">
+            <li><a href="/">Eksplorasi &amp; Bandingkan</a></li>
+            <li><a href="/arsitektur">Arsitektur Pipeline &amp; Simulasi RRF</a></li>
+            <li><a href="/benchmark">Benchmark 12 Query &amp; Audit Qrels</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Spesifikasi Korpus</h4>
+          <ul class="footer-links mono" style="font-size:0.78rem">
+            <li>1.177 berita (detik 623 · bola 554)</li>
+            <li>5.321 term unik (inverted index)</li>
+            <li>1.885 chunk × 384D (MaxP)</li>
+            <li>301 qrels manual (106 relevan)</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-meta">
+        <span>Tugas 3 Temu Kembali Informasi · Prodi Informatika UMM (2026/2027)</span>
+        <span>Disusun oleh <strong>Agus Susanto</strong> (373) &amp; <strong>Boby Yohansyah</strong> (374)</span>
+      </div>
+    </div>
+  </footer>
+
+  {% if corpus_json %}
+  <script id="corpus-json" type="application/json">{{ corpus_json|safe }}</script>
+  {% endif %}
+  {% if not is_embedded %}
+  <script src="/static/korpus.js"></script>
+  <script src="/static/app.js"></script>
+  {% endif %}
+</body>
+</html>
+{% endif %}

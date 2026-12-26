@@ -1,0 +1,24 @@
+{
+  "model_name": "intfloat/multilingual-e5-small",
+  "model_source": "https://huggingface.co/intfloat/multilingual-e5-small",
+  "embedding_dim": 384,
+  "max_seq_length": 512,
+  "query_prefix": "query: ",
+  "passage_prefix": "passage: ",
+  "chunk_words": 200,
+  "chunk_overlap": 50,
+  "aggregation": "MaxP (skor dokumen = skor potongan tertinggi)",
+  "normalize_embeddings": true,
+  "n_documents": 1177,
+  "n_chunks": 1885,
+  "mean_tokens_per_chunk": 249.8763925729443,
+  "max_tokens_per_chunk": 492,
+  "chunks_truncated": 0,
+  "encode_seconds": 205.06,
+  "device": "cpu",
+  "versions": {
+    "sentence_transformers": "6.3.0",
+    "transformers": "5.27.1",
+    "torch": "2.16.0+cpu"
+  }
+}

@@ -1,0 +1,165 @@
+{% extends "base.html" %}
+
+{% macro page_body() %}
+<main id="page-main" class="method-hybrid">
+  <!-- Banner Benchmark + 4 KPI Hero Tiles -->
+  <section class="page-banner">
+    <div class="wrap">
+      <div class="kicker">TREC-Style Evaluation · 12 Query · 301 Manual Qrels</div>
+      <h1>Benchmark Kuantitatif &amp; Audit Relevansi</h1>
+      <p style="color:var(--slate-500);max-width:740px">
+        Seluruh metode diuji pada 6 query <strong>kata kunci</strong> (Q1–Q6) dan 6 query <strong>parafrase</strong> (Q7–Q12) dengan pool Top-10 yang sama (301 pasangan dinilai manual, 106 relevan).
+      </p>
+
+      <div class="kpi-strip">
+        <div class="kpi-tile">
+          <div class="kpi-label">MAP@10 Tertinggi</div>
+          <div class="kpi-val is-crimson">0.811</div>
+          <div class="kpi-sub">Hybrid RRF (+13,7% vs BM25)</div>
+        </div>
+        <div class="kpi-tile">
+          <div class="kpi-label">MRR@10 Sempurna</div>
+          <div class="kpi-val">1.000</div>
+          <div class="kpi-sub">Rank #1 Hybrid selalu relevan</div>
+        </div>
+        <div class="kpi-tile">
+          <div class="kpi-label">Recall@10 Tertinggi</div>
+          <div class="kpi-val" style="color:#0f766e">0.774</div>
+          <div class="kpi-sub">Semantic Search (E5-384D)</div>
+        </div>
+        <div class="kpi-tile">
+          <div class="kpi-label">Latensi Hybrid (CPU)</div>
+          <div class="kpi-val" style="color:#2563eb">15.3 ms</div>
+          <div class="kpi-sub">BM25 0,7 ms · Semantic 12,3 ms</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Scoreboard Interaktif + Tabel Lengkap -->
+  <section class="section">
+    <div class="wrap">
+      <div class="bento-card span-12">
+        <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:14px;margin-bottom:20px">
+          <div>
+            <div class="kicker">Interactive Scoreboard</div>
+            <h2 id="eval-bars-title" style="margin-bottom:0">MAP@10 Rata-Rata · Semua 12 Query</h2>
+          </div>
+
+          <div style="display:flex;flex-wrap:wrap;gap:12px">
+            <div style="display:flex;gap:5px;flex-wrap:wrap" role="group" aria-label="Pilih metrik">
+              <button type="button" class="btn btn-dark btn-sm" data-eval-key="metric" data-eval-val="MAP">MAP</button>
+              <button type="button" class="btn btn-outline btn-sm" data-eval-key="metric" data-eval-val="P">Precision</button>
+              <button type="button" class="btn btn-outline btn-sm" data-eval-key="metric" data-eval-val="R">Recall</button>
+              <button type="button" class="btn btn-outline btn-sm" data-eval-key="metric" data-eval-val="MRR">MRR</button>
+            </div>
+            <div style="display:flex;gap:5px;flex-wrap:wrap" role="group" aria-label="Filter tipe query">
+              <button type="button" class="btn btn-dark btn-sm" data-eval-key="tipe" data-eval-val="semua">Semua (12)</button>
+              <button type="button" class="btn btn-outline btn-sm" data-eval-key="tipe" data-eval-val="kata kunci">Kata Kunci</button>
+              <button type="button" class="btn btn-outline btn-sm" data-eval-key="tipe" data-eval-val="parafrase">Parafrase</button>
+            </div>
+            <div style="display:flex;gap:5px" role="group" aria-label="Pilih kedalaman K">
+              <button type="button" class="btn btn-outline btn-sm" data-eval-key="k" data-eval-val="5">K=5</button>
+              <button type="button" class="btn btn-dark btn-sm" data-eval-key="k" data-eval-val="10">K=10</button>
+            </div>
+          </div>
+        </div>
+
+        <div id="eval-bars"></div>
+
+        <details style="margin-top:20px;padding-top:14px;border-top:1px solid var(--slate-200)" open>
+          <summary style="cursor:pointer;font-weight:700;font-size:0.88rem;color:var(--slate-700)">
+            Tabel ringkasan lengkap K=5, K=10 &amp; latensi rata-rata
+          </summary>
+          <div style="overflow-x:auto;margin-top:12px">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Metode</th>
+                  <th>P@5</th><th>R@5</th><th>MRR@5</th><th>MAP@5</th>
+                  <th>P@10</th><th>R@10</th><th>MRR@10</th><th>MAP@10</th>
+                  <th>Latensi</th>
+                </tr>
+              </thead>
+              <tbody>
+                {% for row in summary_rows %}
+                <tr class="{% if row.method == 'hybrid' %}is-top{% endif %}">
+                  <td>{{ row.label }}</td>
+                  <td class="mono">{{ "%.3f"|format(row['P@5']) }}</td>
+                  <td class="mono">{{ "%.3f"|format(row['R@5']) }}</td>
+                  <td class="mono">{{ "%.3f"|format(row['MRR@5']) }}</td>
+                  <td class="mono">{{ "%.3f"|format(row['MAP@5']) }}</td>
+                  <td class="mono">{{ "%.3f"|format(row['P@10']) }}</td>
+                  <td class="mono">{{ "%.3f"|format(row['R@10']) }}</td>
+                  <td class="mono">{{ "%.3f"|format(row['MRR@10']) }}</td>
+                  <td class="mono">{{ "%.3f"|format(row['MAP@10']) }}</td>
+                  <td class="mono">{{ "%.1f"|format(row.latency_ms) }} ms</td>
+                </tr>
+                {% endfor %}
+              </tbody>
+            </table>
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Clickable 12-Query MAP@10 Heatmap + Live Audit Qrels Panel -->
+  <section class="section" style="padding-top:0">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="kicker">Interactive Per-Query Heatmap</div>
+          <h2>Klik baris query mana pun untuk mengaudit Top-5 &amp; alasan qrels</h2>
+        </div>
+      </div>
+
+      <div class="bento-card" style="padding:16px;overflow-x:auto">
+        <table class="hm-table">
+          <thead>
+            <tr>
+              <th>Query Uji</th>
+              <th>Tipe</th>
+              <th>Rel</th>
+              <th>BM25</th>
+              <th>TF-IDF</th>
+              <th>Semantic</th>
+              <th>Hybrid</th>
+            </tr>
+          </thead>
+          <tbody>
+            {% for q in query_table %}
+            <tr class="hm-row" data-qid="{{ q.query_id }}">
+              <td>
+                <strong class="mono" style="color:var(--crimson)">{{ q.query_id }}</strong>
+                <span style="margin-left:6px;font-weight:700">{{ q.query }}</span>
+              </td>
+              <td><span class="doc-id-pill">{{ q.tipe }}</span></td>
+              <td class="mono" style="font-weight:700">{{ q.n_relevan }}</td>
+              {% for m in ['bm25', 'tfidf', 'semantic', 'hybrid'] %}
+              {% set v = q.map10[m] %}
+              {% set bg_alpha = (0.08 + v * 0.62)|round(2) %}
+              <td class="hm-cell" style="background:rgba(13, 148, 136, {{ bg_alpha }});color:{{ '#ffffff' if v >= 0.65 else '#0f172a' }}">
+                {{ "%.2f"|format(v) }}
+              </td>
+              {% endfor %}
+            </tr>
+            {% endfor %}
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Panel Audit Dinamis untuk Baris Heatmap Terpilih -->
+      <div style="margin-top:18px">
+        <div id="audit-criteria" class="bento-card" style="padding:16px 20px"></div>
+        <div id="audit-grid" class="audit-grid"></div>
+      </div>
+    </div>
+  </section>
+
+  <script id="eval-data-json" type="application/json">{{ eval_payload_json|safe }}</script>
+</main>
+{% endmacro %}
+
+{% block main %}{{ page_body() }}{% endblock %}
+{% block fragment_main %}{{ page_body() }}{% endblock %}

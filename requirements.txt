@@ -1,0 +1,27 @@
+# =============================================================================
+# Dependencies — GarudaSearch Semantic (Tugas 3 Temu Kembali Informasi)
+# Siap untuk instalasi lokal maupun deploy langsung di Streamlit Community Cloud
+# =============================================================================
+
+# --- PyTorch versi CPU-only (wajib agar ringan & muat RAM Streamlit Cloud) ---
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.16.0+cpu
+
+# --- Semantic Search ---
+sentence-transformers>=3.0
+transformers>=4.40
+
+# --- Metode klasik (dari Tugas 2) & pengolahan data ---
+Sastrawi>=1.0.1
+pandas>=2.0
+numpy>=1.24
+
+# --- Prototipe web Flask & Streamlit Cloud ---
+Flask>=3.0
+streamlit>=1.35
+
+# --- Visualisasi ---
+matplotlib>=3.8
+# Opsional lokal untuk menjalankan .ipynb:
+# ipykernel>=6.0
+# nbconvert>=7.0

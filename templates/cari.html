@@ -1,0 +1,396 @@
+{% extends "base.html" %}
+{% from "_garuda.html" import garuda_hero_crest %}
+
+{% macro command_search(compact=False) %}
+<form id="search-form" method="GET" action="/" class="command-box">
+  <div class="cmd-row">
+    <div class="cmd-input-wrap">
+      <svg class="cmd-ico" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true">
+        <circle cx="11" cy="11" r="7"/><line x1="20" y1="20" x2="16.2" y2="16.2"/>
+      </svg>
+      <label class="sr-only" for="q-input">Query pencarian berita Timnas Indonesia</label>
+      <input id="q-input" class="cmd-input" type="text" name="q" value="{{ query }}"
+             placeholder="Cari bebas, mis. penjaga gawang pahlawan penalti"
+             autocomplete="off" {% if not compact and not is_embedded %}autofocus{% endif %}>
+      <button type="button" id="q-clear" class="cmd-clear" aria-label="Hapus query">✕</button>
+    </div>
+
+    <button type="submit" class="btn btn-primary">
+      <svg class="spin-ico" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true">
+        <circle cx="11" cy="11" r="7"/><line x1="20" y1="20" x2="16.2" y2="16.2"/>
+      </svg>
+      <span class="btn-lbl">Telusuri</span>
+    </button>
+  </div>
+
+  <div class="cmd-toolbar">
+    <div class="seg-group" role="radiogroup" aria-label="Pilih metode retrieval">
+      {% for key, label in ui_methods %}
+      <label class="seg-pill method-{{ key }}">
+        <input type="radio" name="method" value="{{ key }}" {% if method == key %}checked{% endif %}>
+        <span class="seg-dot" aria-hidden="true"></span>
+        <span>{{ label }}</span>
+      </label>
+      {% endfor %}
+    </div>
+
+    <div class="seg-group" role="radiogroup" aria-label="Jumlah dokumen teratas">
+      {% for k in [5, 10, 20] %}
+      <label class="seg-pill method-{{ method }}">
+        <input type="radio" name="top_k" value="{{ k }}" {% if top_k == k %}checked{% endif %}>
+        <span class="mono">Top-{{ k }}</span>
+      </label>
+      {% endfor %}
+    </div>
+  </div>
+</form>
+{% endmacro %}
+
+{% macro page_body() %}
+<main id="page-main" class="method-{{ method }}" data-method="{{ method }}" data-has-query="{{ '1' if query else '0' }}">
+{% if not query %}
+  <!-- ======================================================================
+       CENTERED EDITORIAL HERO + LIVE 384D VECTOR CONSTELLATION CANVAS
+       ====================================================================== -->
+  <section class="hero-studio">
+    <canvas id="vector-canvas" aria-hidden="true"></canvas>
+    <div class="wrap hero-center">
+      {{ garuda_hero_crest() }}
+
+      <h1 class="hero-title">
+        Pencarian <span class="grad-accent">Semantik &amp; Hybrid</span><br>Berita Timnas Indonesia
+      </h1>
+      <p class="hero-desc">
+        Uji kedekatan makna berbasis <strong>Multilingual E5 (384D)</strong> dan fusi peringkat <strong>Hybrid RRF</strong> dibandingkan dengan <strong>Okapi BM25</strong> &amp; <strong>TF-IDF</strong> pada 1.177 berita FIFA ASEAN Cup &amp; Piala AFF 2026.
+      </p>
+
+      {{ command_search(compact=False) }}
+
+      <div class="hero-suggestions">
+        {% for tq in test_queries[:8] %}
+        <a class="sug-chip {% if tq.tipe == 'parafrase' %}is-para{% endif %}"
+           href="/?q={{ tq.query|urlencode }}&method=hybrid&top_k=5"
+           title="{{ tq.kriteria }}">
+          <span class="sug-badge">{{ tq.query_id }}</span>
+          <span>{{ tq.query }}</span>
+        </a>
+        {% endfor %}
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================================
+       BENTO GRID STUDIO INTERAKTIF (DATA NYATA KORPUS TIMNAS)
+       ====================================================================== -->
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="kicker">Interactive Retrieval Lab</div>
+          <h2>Eksplorasi cara kerja 4 metode langsung dari korpus</h2>
+        </div>
+        <a class="btn btn-outline btn-sm" href="/benchmark">Lihat Benchmark 12 Query →</a>
+      </div>
+
+      <div class="bento-grid">
+        <!-- Bento 1 (Dark Obsidian): Semantic Vector Space Arena -->
+        <div class="bento-card bento-dark span-7" id="bento-semantic">
+          <div>
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap">
+              <span class="kicker">01 · Semantic Embedding (384D)</span>
+              <div style="display:flex;gap:6px">
+                <button type="button" class="btn btn-outline btn-sm" data-vec-mode="lex">Lexical</button>
+                <button type="button" class="btn btn-gold btn-sm" data-vec-mode="vec">Vektor E5</button>
+              </div>
+            </div>
+            <h3 style="color:#fff;margin-top:6px">Menemukan makna meski kosakatanya berbeda</h3>
+            <p style="font-size:0.9rem">
+              Pada query parafrase <strong>Q7</strong>, artikel berita Mitchell Baker tidak memakai kata <em>“mahasiswa”</em> — melainkan <em>“Kuliah Finance di Georgetown University”</em>.
+            </p>
+
+            <div class="vec-arena">
+              <div class="vec-node">
+                <small>QUERY PENGGUNA (Q7)</small>
+                “pemain timnas yang masih berstatus <strong style="color:#fbbf24">mahasiswa</strong>”
+              </div>
+              <div class="vec-bridge">
+                <span class="vec-score">cos ≈ 0.854</span>
+                <span class="vec-sub mono" style="font-size:0.68rem;color:#94a3b8">E5 MaxP</span>
+              </div>
+              <div class="vec-node">
+                <small>DOKUMEN D93 · RANK #1</small>
+                “Mitchell Baker: Striker Timnas, Ternyata <strong style="color:#5eead4">Kuliah Finance di Georgetown</strong>”
+              </div>
+            </div>
+          </div>
+
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-top:16px">
+            <span class="vec-note" style="font-size:0.8rem;color:#cbd5e1;flex:1">
+              Vektor E5 (384D) menempatkan 'berstatus mahasiswa' dekat dengan 'kuliah di Georgetown University' → Rank #1.
+            </span>
+            <a class="btn btn-gold btn-sm" href="/?q=pemain+timnas+yang+masih+berstatus+mahasiswa&method=semantic&top_k=5">Uji Q7 →</a>
+          </div>
+        </div>
+
+        <!-- Bento 2: BM25 Saturation Slider + Real Corpus IDF -->
+        <div class="bento-card span-5">
+          <div>
+            <span class="kicker" style="color:#2563eb">02 · BM25 &amp; TF-IDF Korpus</span>
+            <h3>Bobot kata langka &amp; saturasi TF</h3>
+            <p style="font-size:0.88rem;color:var(--slate-500)">
+              Geser frekuensi kemunculan kata untuk melihat batas saturasi BM25 (<code>k₁ = 1,2</code>):
+            </p>
+
+            <div style="margin:12px 0 14px;padding:12px;border-radius:12px;background:var(--bg);border:1px solid var(--slate-200)">
+              <input id="bm25-slider" class="range-slider" type="range" min="1" max="10" value="3" aria-label="Frekuensi kemunculan kata (TF)">
+              <div class="idf-track" style="margin:6px 0;height:8px">
+                <div id="bm25-sat-fill" style="height:100%;width:71%;border-radius:999px;background:linear-gradient(90deg,#2563eb,#0d9488);transition:width 0.2s"></div>
+              </div>
+              <div id="bm25-readout" class="mono" style="font-size:0.76rem;color:var(--slate-700)"></div>
+            </div>
+
+            <div class="idf-list">
+              {% for row in idf_samples[:5] %}
+              <div class="idf-row">
+                <span class="mono" style="font-weight:700;text-align:right;color:var(--slate-700)">{{ row.term }}</span>
+                <div class="idf-track"><div class="idf-fill" data-grow style="--w:{{ row.pct }}%"></div></div>
+                <span class="mono" style="font-size:0.78rem;font-weight:700;color:#c2410c">{{ "%.2f"|format(row.idf) }}</span>
+              </div>
+              {% endfor %}
+            </div>
+          </div>
+
+          <div style="margin-top:14px">
+            <a class="btn btn-outline btn-sm" href="/?q=Mitchell+Baker+top+skor+Piala+AFF&method=bm25&top_k=5">Uji ketepatan BM25 (Q3) →</a>
+          </div>
+        </div>
+
+        <!-- Bento 3: Hybrid RRF Q10 Shuffler -->
+        <div class="bento-card span-6 method-hybrid" id="bento-hybrid">
+          <div>
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap">
+              <span class="kicker">03 · Hybrid RRF (k = 60)</span>
+              <div style="display:flex;gap:5px">
+                <button type="button" class="btn btn-outline btn-sm" data-shuf-mode="bm25">BM25</button>
+                <button type="button" class="btn btn-outline btn-sm" data-shuf-mode="semantic">Semantic</button>
+                <button type="button" class="btn btn-dark btn-sm" data-shuf-mode="hybrid">Hybrid</button>
+              </div>
+            </div>
+            <h3 style="margin-top:6px">Fusi peringkat mengangkat artikel konsisten</h3>
+            <p style="font-size:0.87rem;color:var(--slate-500)">
+              Simulasi nyata <strong>Q10 (pemain kelelahan)</strong>: dokumen <code>D554</code> hanya #9 di BM25 dan #10 di Semantic, tetapi naik ke <strong>#3 di Hybrid</strong>.
+            </p>
+            <div class="shuf-list"></div>
+          </div>
+
+          <div style="margin-top:14px;display:flex;gap:8px;flex-wrap:wrap">
+            <a class="btn btn-primary btn-sm" href="/?q=pemain+yang+kecapekan+karena+jadwal+padat+antara+klub+dan+tim+nasional&method=compare&top_k=5">Bandingkan Q10 →</a>
+            <a class="btn btn-outline btn-sm" href="/arsitektur#rrf-studio">Buka Studio RRF</a>
+          </div>
+        </div>
+
+        <!-- Bento 4: Ringkasan Benchmark & 12 Query Deck -->
+        <div class="bento-card span-6">
+          <div>
+            <span class="kicker" style="color:#0f766e">04 · Ringkasan Evaluasi (K = 10)</span>
+            <h3>Performa 12 query uji pada ground truth yang sama</h3>
+            <p style="font-size:0.87rem;color:var(--slate-500)">
+              Tidak ada metode yang menang di semua query — BM25 tajam di nama persis, Semantic kuat di parafrase, Hybrid paling stabil.
+            </p>
+
+            <div style="margin-top:14px;overflow-x:auto">
+              <table class="data-table">
+                <thead>
+                  <tr><th>Metode</th><th>P@10</th><th>R@10</th><th>MRR@10</th><th>MAP@10</th></tr>
+                </thead>
+                <tbody>
+                  {% for r in eval_preview %}
+                  <tr class="{% if r.method == 'hybrid' %}is-top{% endif %}">
+                    <td>{{ r.label }}</td>
+                    <td class="mono">{{ "%.3f"|format(r['P@10']) }}</td>
+                    <td class="mono">{{ "%.3f"|format(r['R@10']) }}</td>
+                    <td class="mono">{{ "%.3f"|format(r['MRR@10']) }}</td>
+                    <td class="mono">{{ "%.3f"|format(r['MAP@10']) }}</td>
+                  </tr>
+                  {% endfor %}
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div style="margin-top:16px;display:flex;gap:8px;flex-wrap:wrap">
+            <a class="btn btn-dark btn-sm" href="/benchmark">Buka Heatmap &amp; Audit Qrels →</a>
+            <a class="btn btn-outline btn-sm" href="/?q=Indonesia+dipermalukan+Vietnam+tanpa+balas+di+kandang+sendiri&method=compare&top_k=5">Bandingkan Q8</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+{% else %}
+  <!-- ======================================================================
+       WORKSPACE HASIL PENCARIAN / ARENA BANDINGKAN
+       ====================================================================== -->
+  <section class="search-workspace-top">
+    <div class="wrap">
+      {{ command_search(compact=True) }}
+    </div>
+  </section>
+
+  {% if method == 'compare' %}
+  <section class="section" style="padding:26px 0 56px">
+    <div class="wrap">
+      <div class="arena-banner">
+        <div>
+          <strong style="color:#fbbf24">Arena Perbandingan 4 Metode</strong> · Query: <strong>“{{ query }}”</strong> · selesai dalam <span class="mono">{{ "%.0f"|format(elapsed_ms) }} ms</span>.
+          <div style="font-size:0.8rem;color:#94a3b8;margin-top:2px">Bandingkan urutan dokumennya, bukan nilai absolut skor. Klik tombol <strong>“Ada di X metode”</strong> untuk melacak dokumen yang sama lintas kolom.</div>
+        </div>
+        <a class="btn btn-outline btn-sm" href="/">← Kembali ke Studio</a>
+      </div>
+
+      <div class="arena-grid">
+        {% for m in compare_order %}
+        <div class="arena-col method-{{ m }}">
+          <div class="arena-col-head">
+            <h3>{{ compare_labels[m] }}</h3>
+            <span>{{ compare_results[m]|length }} dok · {{ "%.0f"|format(compare_timings[m]) }} ms</span>
+          </div>
+
+          {% for item in compare_results[m] %}
+          {% set occ = doc_occurrences[item.doc_id] %}
+          <article class="cmp-card" data-doc="{{ item.doc_id }}">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:6px">
+              <span style="display:inline-flex;align-items:center;gap:6px">
+                <span class="rank-chip">#{{ item.rank }}</span>
+                <span class="doc-id-pill">{{ item.doc_id }}</span>
+              </span>
+              <span class="mono" style="font-size:0.74rem;font-weight:700;color:var(--m-deep)">{{ score_label[m] }} {{ item.score }}</span>
+            </div>
+            <a class="cmp-title" href="{{ item.url }}" target="_blank" rel="noopener">{{ item.title }}</a>
+            {% if item.ranks %}
+            <div class="mono" style="font-size:0.7rem;color:var(--slate-500);margin-bottom:7px">
+              BM25 #{{ item.ranks.bm25 or '–' }} · Sem #{{ item.ranks.semantic or '–' }}
+            </div>
+            {% endif %}
+            <button type="button" class="track-btn" data-track-doc="{{ item.doc_id }}">
+              {% if occ > 1 %}Ada di {{ occ }} metode{% else %}Unik di kolom ini{% endif %}
+            </button>
+          </article>
+          {% else %}
+          <p style="font-size:0.84rem;color:var(--slate-500);text-align:center;padding:20px 8px">Tidak ada kecocokan kata.</p>
+          {% endfor %}
+        </div>
+        {% endfor %}
+      </div>
+    </div>
+  </section>
+
+  {% else %}
+  <section class="wrap workspace-grid">
+    <!-- Kolom Kiri: Daftar Kartu Berita Hasil -->
+    <div>
+      <div class="workspace-meta">
+        <div class="stat-badges">
+          <span class="stat-pill is-method">{{ method_label }}</span>
+          <span class="stat-pill mono">{{ results|length }} dokumen</span>
+          <span class="stat-pill mono">{{ "%.0f"|format(elapsed_ms) }} ms</span>
+        </div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap">
+          <a class="btn btn-outline btn-sm" href="/?q={{ query|urlencode }}&method=compare&top_k={{ top_k }}">Bandingkan 4 Metode</a>
+          <a class="btn btn-outline btn-sm" href="/">← Beranda</a>
+        </div>
+      </div>
+
+      {% if results %}
+      <div class="res-stack">
+        {% for item in results %}
+        <article class="res-card"
+                 data-doc="{{ item.doc_id }}"
+                 data-rank="{{ item.rank }}"
+                 data-score="{{ item.score }}"
+                 data-title="{{ item.title }}">
+          <div class="res-head">
+            <div class="res-tags">
+              <span class="rank-chip">#{{ item.rank }}</span>
+              <span class="doc-id-pill">{{ item.doc_id }}</span>
+              <span class="src-tag {% if item.sumber == 'detik.com' %}src-detik{% else %}src-bola{% endif %}">{{ item.sumber }}</span>
+            </div>
+            <span class="score-gauge">{{ score_label[method] }} {{ item.score }}</span>
+          </div>
+
+          <a class="res-title" href="{{ item.url }}" target="_blank" rel="noopener">{{ item.title }}</a>
+
+          {% if item.ranks %}
+          <div class="rrf-origins">
+            <span class="orig-chip orig-bm25">BM25: {{ '#' ~ item.ranks.bm25 if item.ranks.bm25 else 'di luar Top-100' }}</span>
+            <span class="orig-chip orig-sem">Semantic: {{ '#' ~ item.ranks.semantic if item.ranks.semantic else 'di luar Top-100' }}</span>
+          </div>
+          {% endif %}
+
+          <div class="snippet-box">
+            <div class="snippet-kicker">
+              {% if item.snippet_sim is not none %}
+                Kalimat terdekat secara vektor (cosine {{ item.snippet_sim }})
+              {% else %}
+                Kutipan kalimat yang memuat kata query
+              {% endif %}
+            </div>
+            <div>{{ item.snippet_html }}</div>
+          </div>
+        </article>
+        {% endfor %}
+      </div>
+      {% else %}
+      <div class="empty-card">
+        <h3>Tidak ada dokumen yang cocok secara lexical</h3>
+        <p style="color:var(--slate-500);max-width:480px;margin:0 auto 18px;font-size:0.92rem">
+          Metode <strong>{{ method_label }}</strong> membutuhkan kecocokan kata persis setelah stemming Sastrawi. Coba alihkan ke <strong>Semantic Search</strong> atau <strong>Hybrid RRF</strong>.
+        </p>
+        <div style="display:flex;justify-content:center;gap:10px;flex-wrap:wrap">
+          <a class="btn btn-primary btn-sm" href="/?q={{ query|urlencode }}&method=semantic&top_k={{ top_k }}">Cari dengan Semantic</a>
+          <a class="btn btn-dark btn-sm" href="/?q={{ query|urlencode }}&method=hybrid&top_k={{ top_k }}">Cari dengan Hybrid</a>
+        </div>
+      </div>
+      {% endif %}
+    </div>
+
+    <!-- Kolom Kanan: Live Tactical Similarity Radar + Query Inspector -->
+    <aside class="side-panel">
+      <div class="radar-card">
+        <div class="radar-head">
+          <strong>Radar Kemiripan Top-{{ results|length }}</strong>
+          <span class="mono" style="font-size:0.7rem;color:#fbbf24">Q = Pusat</span>
+        </div>
+        <canvas id="radar-canvas" aria-label="Visualisasi radar jarak skor dokumen terhadap query"></canvas>
+        <div id="radar-caption" class="radar-caption">
+          Arahkan kursor ke kartu berita untuk menyorot jaraknya terhadap titik Query (Q).
+        </div>
+      </div>
+
+      <div class="inspector-card">
+        <div class="kicker" style="margin-bottom:8px">Inspeksi Pemrosesan Query</div>
+        <div style="margin-bottom:10px">
+          <div style="font-size:0.76rem;font-weight:700;color:var(--slate-500);margin-bottom:4px">Token Sastrawi (BM25 / TF-IDF):</div>
+          {% if query_tokens %}
+            {% for tok in query_tokens %}<span class="tok-chip">{{ tok }}</span>{% endfor %}
+          {% else %}
+            <span style="font-size:0.8rem;color:var(--slate-400)">Semua kata terhapus sebagai stopword.</span>
+          {% endif %}
+        </div>
+        <div style="margin-bottom:12px">
+          <div style="font-size:0.76rem;font-weight:700;color:var(--slate-500);margin-bottom:4px">Masukan Transformer (E5-384D):</div>
+          <span class="tok-chip">query: {{ query }}</span>
+        </div>
+        <a class="btn btn-outline btn-sm" style="width:100%" href="/arsitektur?q={{ query|urlencode }}#rrf-studio">
+          Simulasikan RRF untuk query ini →
+        </a>
+      </div>
+    </aside>
+  </section>
+  {% endif %}
+{% endif %}
+</main>
+{% endmacro %}
+
+{% block main %}{{ page_body() }}{% endblock %}
+{% block fragment_main %}{{ page_body() }}{% endblock %}

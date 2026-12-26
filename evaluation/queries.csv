@@ -1,0 +1,13 @@
+﻿query_id,tipe,query,kriteria
+Q1,kata kunci,Emil Audero penalti final,Relevan jika artikel membahas peran/aksi kiper Emil Audero dalam adu penalti final FIFA ASEAN Cup 2026 atau penghargaan/pujian atas aksinya itu.
+Q2,kata kunci,kartu merah Thom Haye,"Relevan jika artikel membahas kartu merah yang diterima Thom Haye (kejadian, tanggapan, atau dampaknya bagi tim)."
+Q3,kata kunci,Mitchell Baker top skor Piala AFF,Relevan jika artikel membahas status/persaingan Mitchell Baker sebagai top skor (pencetak gol terbanyak) di Piala AFF 2026. Top skor FIFA ASEAN Cup TIDAK relevan (turnamen berbeda).
+Q4,kata kunci,FAM protes FIFA injury time,Relevan jika artikel membahas protes/surat/laporan FAM (federasi Malaysia) ke FIFA atau polemik tambahan waktu (injury time) laga Indonesia vs Bangladesh.
+Q5,kata kunci,Prabowo nonton final GBK,Relevan jika artikel memberitakan Presiden Prabowo hadir/menonton atau diundang menonton laga final di GBK.
+Q6,kata kunci,Elkan Baggott gol final Thailand,Relevan jika artikel membahas gol yang dicetak Elkan Baggott pada laga final melawan Thailand.
+Q7,parafrase,pemain timnas yang masih berstatus mahasiswa,"Relevan jika artikel membahas pemain timnas yang sedang kuliah/menempuh pendidikan tinggi (mis. skripsi, kuliah di kampus)."
+Q8,parafrase,Indonesia dipermalukan Vietnam tanpa balas di kandang sendiri,"Relevan jika artikel membahas kekalahan telak Indonesia dari Vietnam (0-3) di Piala AFF 2026 beserta jalannya laga, tanggapan, atau dampaknya."
+Q9,parafrase,cara menonton siaran pertandingan secara daring,Relevan jika artikel memberi informasi cara/tautan menonton siaran langsung (live streaming) atau saluran siaran laga timnas.
+Q10,parafrase,pemain yang kecapekan karena jadwal padat antara klub dan tim nasional,Relevan jika artikel membahas kelelahan/kebugaran pemain akibat padatnya jadwal atau bolak-balik antara klub dan timnas.
+Q11,parafrase,reaksi pelatih lawan setelah timnya kalah di partai puncak,Relevan jika artikel memuat tanggapan pelatih tim lawan (Thailand) setelah kalah dari Indonesia di final FIFA ASEAN Cup 2026.
+Q12,parafrase,turnamen baru yang dibuat FIFA untuk negara Asia Tenggara,Relevan jika artikel menjelaskan pembentukan/peluncuran/konsep FIFA ASEAN Cup sebagai turnamen baru FIFA.

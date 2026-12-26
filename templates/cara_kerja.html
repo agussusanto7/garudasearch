@@ -1,0 +1,170 @@
+{% extends "base.html" %}
+
+{% macro page_body() %}
+<main id="page-main" class="method-hybrid">
+  <!-- Banner Arsitektur -->
+  <section class="page-banner">
+    <div class="wrap" style="max-width:860px">
+      <div class="kicker">Arsitektur Sistem · Tugas 1 → 2 → 3</div>
+      <h1>Pipeline Modern IR &amp; Studio Simulasi Hybrid RRF</h1>
+      <p style="color:var(--slate-500);font-size:1.02rem;max-width:720px">
+        Seluruh metode klasik (Okapi BM25, TF-IDF VSM) dan metode modern (Semantic Embedding E5, Hybrid RRF) dibangun di atas <strong>1.177 berita bersih</strong> yang sama agar perbandingan adil dan transparan.
+      </p>
+    </div>
+  </section>
+
+  <!-- Grid 6 Tahap Pipeline Teknis -->
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="kicker">End-to-End Architecture</div>
+          <h2>6 Tahap Pemrosesan dari Korpus ke Peringkat</h2>
+        </div>
+      </div>
+
+      <div class="pipeline-grid">
+        <div class="pipe-card method-tfidf">
+          <span class="pipe-num">STAGE 01</span>
+          <h3>Pembersihan Korpus</h3>
+          <p style="font-size:0.88rem;color:var(--slate-500)">
+            Dari 1.182 artikel <code>detik.com</code> &amp; <code>bola.com</code>, dibuang 5 duplikat identik template <em>“Link Live Streaming”</em> (<code>D209, D404, D408, D552, D600</code>) → <strong>1.177 dokumen</strong> dengan <code>doc_id</code> asli terjaga.
+          </p>
+        </div>
+
+        <div class="pipe-card method-bm25">
+          <span class="pipe-num">STAGE 02</span>
+          <h3>Representasi Teks Ganda</h3>
+          <p style="font-size:0.88rem;color:var(--slate-500)">
+            Jalur klasik memakai <code>text_preprocessed</code> (case folding, hapus noise/stopword, stemming Sastrawi). Jalur semantik memakai <code>text_semantic</code> utuh agar konteks kalimat tidak hilang.
+          </p>
+        </div>
+
+        <div class="pipe-card method-bm25">
+          <span class="pipe-num">STAGE 03</span>
+          <h3>Inverted Index (5.321 Term)</h3>
+          <p style="font-size:0.88rem;color:var(--slate-500)">
+            Dibangun dari judul + isi (<code>avgdl = 165</code> token) untuk <strong>Okapi BM25</strong> (<code>k₁=1,2; b=0,75</code>) dan <strong>TF-IDF VSM</strong> dengan normalisasi norma dokumen penuh ‖d‖.
+          </p>
+        </div>
+
+        <div class="pipe-card method-semantic">
+          <span class="pipe-num">STAGE 04</span>
+          <h3>Sliding Chunking (1.885)</h3>
+          <p style="font-size:0.88rem;color:var(--slate-500)">
+            Artikel hingga 1.441 kata dipecah jendela geser <strong>200 kata</strong> (overlap 50) + judul di tiap potongan. Maksimal 492 token/chunk → <strong>0 potongan terpotong</strong> batas 512 token model.
+          </p>
+        </div>
+
+        <div class="pipe-card method-semantic">
+          <span class="pipe-num">STAGE 05</span>
+          <h3>Embedding E5 &amp; MaxP</h3>
+          <p style="font-size:0.88rem;color:var(--slate-500)">
+            <code>intfloat/multilingual-e5-small</code> meng-encode potongan (<code>passage:</code>) &amp; query (<code>query:</code>) menjadi vektor ternormalisasi 384D. Skor dokumen = cosine potongan tertinggi (<strong>MaxP</strong>).
+          </p>
+        </div>
+
+        <div class="pipe-card method-hybrid">
+          <span class="pipe-num">STAGE 06</span>
+          <h3>Hybrid RRF (k = 60)</h3>
+          <p style="font-size:0.88rem;color:var(--slate-500)">
+            Top-100 peringkat BM25 dan Semantic digabung dengan rumus <code>RRF(d) = Σ 1/(60 + rankᵢ(d))</code> tanpa perlu menyamakan skala skor yang berbeda.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Studio Simulasi RRF Broadcast (Dark Obsidian) -->
+  <section id="rrf-studio" class="studio-dark-section">
+    <div class="wrap" style="max-width:920px">
+      <div class="kicker" style="color:#fbbf24">Live Interactive Simulator</div>
+      <h2 style="color:#ffffff">Studio Simulasi Reciprocal Rank Fusion (k = 60)</h2>
+      <p style="color:#cbd5e1;max-width:720px">
+        Uji query bebas dan amati langsung proporsi kontribusi <span style="color:#93c5fd;font-weight:700">BM25 (biru)</span> versus <span style="color:#5eead4;font-weight:700">Semantic E5 (toska)</span> pada setiap dokumen Top-6 Hybrid.
+      </p>
+
+      <div class="rrf-panel">
+        <form id="rrf-form">
+          <div class="cmd-row">
+            <input class="cmd-input" type="text" name="q" value="{{ rrf_query }}"
+                   placeholder="Tulis query untuk mensimulasikan fusi peringkat…"
+                   style="background:#0f172a;color:#fff;border:1px solid #334155">
+            <button type="submit" class="btn btn-gold">Simulasikan RRF</button>
+          </div>
+          <div style="display:flex;gap:7px;flex-wrap:wrap;margin-top:12px">
+            <button type="button" class="btn btn-outline btn-sm" data-rrf-sample="Emil Audero penalti final">Q1 · Audero Penalti</button>
+            <button type="button" class="btn btn-outline btn-sm" data-rrf-sample="Indonesia dipermalukan Vietnam tanpa balas di kandang sendiri">Q8 · Indonesia vs Vietnam</button>
+            <button type="button" class="btn btn-outline btn-sm" data-rrf-sample="pemain yang kecapekan karena jadwal padat antara klub dan tim nasional">Q10 · Pemain Kelelahan</button>
+          </div>
+        </form>
+
+        <div id="rrf-output" style="margin-top:18px">
+          {% for r in rrf_initial %}
+          {% set tot = r.score if r.score > 0 else 0.00001 %}
+          {% set pct_b = ((r.bm25_contrib / tot) * 100)|round|int %}
+          {% set pct_s = 100 - pct_b %}
+          <div class="rrf-row">
+            <div class="rrf-top">
+              <a href="{{ r.url }}" target="_blank" rel="noopener" style="font-weight:700;color:#fff;text-decoration:none">
+                <span class="mono" style="color:#fbbf24">#{{ r.rank }}</span> [{{ r.doc_id }}] {{ r.title }}
+              </a>
+              <span class="rrf-badge rb-tot">RRF {{ "%.5f"|format(r.score) }}</span>
+            </div>
+            <div class="rrf-bar-split" title="Kontribusi BM25 {{ pct_b }}% vs Semantic {{ pct_s }}%">
+              <div class="rrf-seg-bm25" style="width:{{ pct_b }}%"></div>
+              <div class="rrf-seg-sem" style="width:{{ pct_s }}%"></div>
+            </div>
+            <div class="rrf-formula">
+              {% if r.bm25_rank %}
+                <span class="rrf-badge rb-bm25">BM25 #{{ r.bm25_rank }} · 1/{{ 60 + r.bm25_rank }} = {{ "%.4f"|format(r.bm25_contrib) }}</span>
+              {% else %}
+                <span class="rrf-badge" style="background:rgba(255,255,255,.07);color:#94a3b8">BM25 &gt; 100 (0)</span>
+              {% endif %}
+              <span style="color:#94a3b8">+</span>
+              {% if r.semantic_rank %}
+                <span class="rrf-badge rb-sem">Semantic #{{ r.semantic_rank }} · 1/{{ 60 + r.semantic_rank }} = {{ "%.4f"|format(r.semantic_contrib) }}</span>
+              {% else %}
+                <span class="rrf-badge" style="background:rgba(255,255,255,.07);color:#94a3b8">Semantic &gt; 100 (0)</span>
+              {% endif %}
+            </div>
+          </div>
+          {% endfor %}
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Spesifikasi Model & Keterbatasan Jujur -->
+  <section class="section">
+    <div class="wrap">
+      <div class="bento-grid">
+        <div class="bento-card span-6">
+          <span class="kicker" style="color:#0f766e">Model Selection Rationale</span>
+          <h3>Mengapa <code>intfloat/multilingual-e5-small</code>?</h3>
+          <ul style="padding-left:18px;margin:10px 0 0;color:var(--slate-600,#475569);font-size:0.9rem;line-height:1.75">
+            <li>Mendukung ±100 bahasa termasuk <strong>Bahasa Indonesia</strong> dengan kualitas retrieval tinggi.</li>
+            <li>Dilatih khusus untuk tugas asymmetric retrieval (<em>query–passage</em>) menggunakan contrastive learning.</li>
+            <li>Mendukung <strong>512 token</strong> (4× lebih lega dibanding MiniLM-L12 yang terbatas 128 token).</li>
+            <li>Efisien di CPU (~118M parameter, 384 dimensi): encode seluruh 1.885 potongan hanya 205 detik sekali jalan.</li>
+          </ul>
+        </div>
+
+        <div class="bento-card span-6">
+          <span class="kicker">Honest Technical Limitations</span>
+          <h3>Batasan &amp; catatan kritis eksperimen</h3>
+          <ul style="padding-left:18px;margin:10px 0 0;color:var(--slate-600,#475569);font-size:0.9rem;line-height:1.75">
+            <li>Embedding dapat tertukar pada entitas sangat dekat (mis. <strong>Piala AFF</strong> vs <strong>FIFA ASEAN Cup</strong> pada Q3).</li>
+            <li>Rentang skor cosine E5 sempit (±0,80–0,92); yang bermakna adalah urutan peringkat, bukan ambang angka mutlak.</li>
+            <li>Sistem menghitung kedekatan vektor statistik — <strong>bukan memahami makna seperti manusia</strong>.</li>
+            <li>Ground truth memakai pooling Top-10 pada 12 query sehingga Recall bersifat relatif terhadap pool.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+{% endmacro %}
+
+{% block main %}{{ page_body() }}{% endblock %}
+{% block fragment_main %}{{ page_body() }}{% endblock %}
